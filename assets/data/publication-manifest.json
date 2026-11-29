@@ -119,7 +119,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "오늘의 만평"
     },
     {
       "id": "innovation-retirement-fund-proposal-20261127",
