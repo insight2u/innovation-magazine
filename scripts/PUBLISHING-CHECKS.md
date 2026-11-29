@@ -14,3 +14,5 @@ Publish through `scripts/publish-checked.sh origin HEAD:main`, which runs the ti
 Image credit standard: description, creator, provider, rights, verified original URL, and edits. Use `article-image-credit.py` only with inspected rights evidence. Preserve existing captions and merge manually rather than duplicate. A publicly viewable image is not automatically reusable. Keep illustration vs documentary-photo qualifications.
 
 Innovation diagram treatment approved2026-11-29 23:46: one small white/gray/teal concept/procedure table per argument, desktop70% up to560px, phone94%, labels/captions at least12px. Illustrations76% up to600px, phone94%. Documentary photos/videos remain distinct. Preserve old figures privately. Run editorial-figure-gate.py. Approval does not extend to Macro.
+
+Publication and revision status: always use publish-checked.sh. It rebuilds and commits the publication manifest from HTML and content commit timestamps before pushing. Layout corrections change modified_at, never published_at or the new-article count. New article HTML must carry publication metadata.

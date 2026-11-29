@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-29T16:23:58.064697+09:00",
+  "updated_at": "2026-11-29T23:49:20+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 6,
-    "article_pages_published": 6,
+    "article_topics_published": 7,
+    "article_pages_published": 7,
     "languages": [
       "ko"
     ]
@@ -19,7 +19,8 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     },
     {
       "id": "innovation-housing-money-design-20261129",
@@ -28,7 +29,8 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     },
     {
       "id": "innovation-impeachment-two-stages-20261129",
@@ -37,7 +39,8 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     },
     {
       "id": "innovation-investor-protection-tools-20261129",
@@ -46,7 +49,8 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     },
     {
       "id": "innovation-thousand-days-alliance-20261129",
@@ -55,7 +59,8 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     },
     {
       "id": "innovation-gangwon-debt-questions-20261129",
@@ -64,7 +69,108 @@
       "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-suncheon-regional-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-suncheon-regional-20261127.html",
+      "published_at": "2026-11-27T16:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-ai-rights-beyond-slogan-20261128",
+      "date": "2026-11-28",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-ai-rights-beyond-slogan-20261128.html",
+      "published_at": "2026-11-28T23:07:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-party-identity-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-party-identity-20261127.html",
+      "published_at": "2026-11-27T15:57:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-cartoon-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-retirement-fund-proposal-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-retirement-fund-proposal-20261127.html",
+      "published_at": "2026-11-27T15:52:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-public-land-housing-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-public-land-housing-20261127.html",
+      "published_at": "2026-11-27T11:03:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-impeachment-calendar-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-impeachment-calendar-20261127.html",
+      "published_at": "2026-11-27T11:03:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-young-merchants-law-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-young-merchants-law-20261127.html",
+      "published_at": "2026-11-27T11:03:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-protection-claim-check-20261127",
+      "date": "2026-11-27",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-protection-claim-check-20261127.html",
+      "published_at": "2026-11-27T11:03:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
+    },
+    {
+      "id": "innovation-housing-capacity-assumptions-20261128",
+      "date": "2026-11-28",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-housing-capacity-assumptions-20261128.html",
+      "published_at": "2026-11-28T23:07:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-11-29T23:49:20+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -74,5 +180,21 @@
     "image_host": "Google Drive",
     "status": "published"
   },
-  "related_video_articles": 3
+  "related_video_articles": 3,
+  "last_content_modified_at": "2026-11-29T23:49:20+09:00",
+  "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
+  "indexed_totals": {
+    "article_topics": 16,
+    "article_pages": 16,
+    "scope": "existing manifest plus article HTML with publication metadata"
+  },
+  "revision_history": [
+    {
+      "modified_at": "2026-11-29T23:49:20+09:00",
+      "kind": "approved_editorial_figure_refinement",
+      "article_pages_covered": 32,
+      "listing_pages_covered": 7,
+      "new_articles_from_revision": 0
+    }
+  ]
 }
