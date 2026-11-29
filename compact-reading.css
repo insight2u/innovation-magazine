@@ -1,0 +1,18 @@
+/* Compact spacing, preserve body text and readable line height. */
+body.compact-reading main{padding-top:18px!important;padding-bottom:24px!important}
+body.compact-reading main p,body.compact-reading main li,body.compact-reading article p{line-height:1.72!important}
+body.compact-reading main p{margin-top:10px!important;margin-bottom:12px!important}
+body.compact-reading main h1{margin-top:10px!important;margin-bottom:16px!important}
+body.compact-reading main h2{margin-top:26px!important;margin-bottom:12px!important;padding-top:14px!important}
+body.compact-reading main h3{margin-top:18px!important;margin-bottom:9px!important}
+body.compact-reading main li{margin-top:5px!important;margin-bottom:6px!important}
+body.compact-reading main figure{margin-top:18px!important;margin-bottom:20px!important}
+body.compact-reading main .note,body.compact-reading main .lead,body.compact-reading .reader-importance{padding-top:10px!important;padding-bottom:10px!important;margin-top:12px!important;margin-bottom:14px!important}
+body.compact-reading .reader-importance p{margin-top:6px!important;margin-bottom:6px!important}
+body.compact-reading .facts{margin-top:18px!important;margin-bottom:20px!important}body.compact-reading .facts>div{padding:12px 16px!important}
+#daily-newsroom .nr-card{padding-top:10px!important;padding-bottom:12px!important;margin-top:0!important;margin-bottom:0!important}
+#daily-newsroom .nr-card h3{margin:6px 0!important}#daily-newsroom .nr-card p{margin:4px 0!important}
+.nr-summary-action{display:flex!important;align-items:flex-end;gap:10px;min-width:0}.nr-summary-action p{flex:1;min-width:0}.nr-summary-action>a{flex:0 0 auto;font-size:12px!important;white-space:nowrap;padding-bottom:3px}
+body.compact-reading .innovation-section{margin-top:20px!important}body.compact-reading .innovation-section article.card,body.compact-reading .innovation-section article.innovation-current-card{padding-top:10px!important;padding-bottom:10px!important}body.compact-reading .innovation-section article p{margin:5px 0!important}
+body.compact-reading .lead2{padding:12px 16px!important;margin-bottom:12px!important}body.compact-reading .brief{padding:9px 14px!important}body.compact-reading .sechead{margin-top:16px!important;margin-bottom:9px!important}body.compact-reading .grid2{gap:12px!important}body.compact-reading .art{padding-top:14px!important;padding-bottom:14px!important}
+@media(max-width:600px){body.compact-reading main{padding-top:14px!important}body.compact-reading main p{line-height:1.72!important}body.compact-reading main h2{margin-top:22px!important}.nr-summary-action{gap:7px}.nr-summary-action>a{font-size:11px!important}}
