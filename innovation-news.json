@@ -1,54 +1,66 @@
 {
-  "checked_at": "2026-11-27T11:57:00+09:00",
-  "mode": "verified-snapshot",
+  "checked_at": "2026-11-29T18:34:48+09:00",
+  "mode": "publisher-rss-verified",
+  "collection_sources": [
+    "https://www.newsis.com/RSS/politics.xml",
+    "https://www.seoul.co.kr/xml/rss/rss_politics.xml"
+  ],
+  "collection_status": {
+    "feeds_ok": [
+      "뉴시스",
+      "서울신문"
+    ],
+    "verified_pages": 12,
+    "errors": []
+  },
   "items": [
     {
-      "title": "조국, 소각 전환형 증시안정펀드 검토·추진 요구",
+      "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
       "publisher": "뉴시스",
-      "published_at": "2026-11-27T10:00:00+09:00",
-      "url": "https://www.newsis.com/view/NISX20261127_0003885631"
+      "published_at": "2026-11-29T17:44:40+09:00",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887785"
     },
     {
-      "title": "신장식, 대법원장 탄핵안 12월 3일 처리 주장…민주당과 일정 이견",
-      "publisher": "뉴스핌",
-      "published_at": "2026-11-27T09:22:00+09:00",
-      "url": "https://newspim.com/news/view/20261127000177"
+      "title": "조국혁신당, 창당 1000일 제2창당 선언…“민주당 반개혁 지역구 30곳서 경쟁”",
+      "publisher": "서울신문",
+      "published_at": "2026-11-29T17:30:00+09:00",
+      "url": "https://www.seoul.co.kr/news/politics/2026/11/29/20261129500085"
     },
     {
-      "title": "혁신당 전남 동부권, 26일 순천 회견서 대법원장 탄핵·공동추진단 촉구",
-      "publisher": "남도방송",
-      "published_at": "2026-11-27T09:21:00+09:00",
-      "url": "http://www.nbn-news.co.kr/news/articleView.html?idxno=88495"
+      "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\"",
+      "publisher": "머니투데이",
+      "published_at": "2026-11-29T17:09:00+09:00",
+      "url": "https://www.mt.co.kr/politics/2026/11/29/2026112915575064980"
     },
     {
-      "title": "특검 후보로 민주당 이임성·혁신당 이정훈 변호사 추천",
+      "title": "창당 1천일 혁신당 \"與와 경쟁·국힘 심판…내란격퇴연합 복원\"",
       "publisher": "연합뉴스",
-      "published_at": "2026-11-26T15:19:00+09:00",
-      "url": "https://www.yna.co.kr/view/AKR20261126133400001"
+      "published_at": "2026-11-29T16:54:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261129040800001"
     },
     {
-      "title": "조국, 일본 입국 거부 뒤 12월 7일 세 번째 독도 방문 계획",
-      "publisher": "뉴스1",
-      "published_at": "2026-11-26T11:49:00+09:00",
-      "url": "https://www.news1.kr/politics/assembly/6366940"
+      "title": "신장식 \"혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다\"",
+      "publisher": "아주경제",
+      "published_at": "2026-11-29T16:33:00+09:00",
+      "url": "https://www.ajunews.com/view/20261129160549914"
     },
     {
-      "title": "조국, 공공기관 이전 부지에 고품질 공공주택 제안",
-      "publisher": "TV조선",
-      "published_at": "2026-11-26T11:07:00+09:00",
-      "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/26/2026112690124.html"
+      "title": "조국 \"李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시\"",
+      "publisher": "아주경제",
+      "published_at": "2026-11-29T15:59:00+09:00",
+      "url": "https://www.ajunews.com/view/20261129154043852"
     },
     {
-      "title": "혁신당 지도부, 대법원장 탄핵 일정 지연 가능성 비판",
-      "publisher": "YTN",
-      "published_at": "2026-11-26T10:56:00+09:00",
-      "url": "https://www.ytn.co.kr/_ln/0101_202611261056468723"
+      "title": "혁신당 \"曺, 사법 정치화로 독립성 훼손…韓판결, 탄핵과 무관\"",
+      "publisher": "연합뉴스",
+      "published_at": "2026-11-29T12:18:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261129026100001"
     },
     {
-      "title": "조국, 여당 내홍 책임론과 혁신당 자체 역량 강조",
-      "publisher": "뉴스1",
-      "published_at": "2026-11-25T23:23:00+09:00",
-      "url": "https://www.news1.kr/politics/assembly/6366276"
+      "title": "조국혁신당 \"조희대 탄핵 사유에 대법원 판결 내용 없어…단체 행동은 정치 개입\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-29T11:30:57+09:00",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887536"
     }
   ]
 }
