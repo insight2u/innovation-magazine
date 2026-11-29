@@ -15,6 +15,38 @@ def stamp(path,first=False):
  args+=['--',str(path)]
  out=subprocess.check_output(args,cwd=ROOT,text=True).splitlines()
  return out[0] if out else None
+
+def section_resolver(folder,kind):
+ """Return fn(item)->section name from existing site data only; None when not verifiable."""
+ import re
+ if kind=='macro':
+  cat={r['id']:r.get('category') for r in json.loads((ROOT/'assets/data/section-catalog.json').read_text())['rows']}
+  def f(item):
+   b=re.sub(r'-(ko|en|ja|zh|es)$','',item['id']);k=b if b.startswith('report-') else 'report-'+b
+   return cat.get(k) or None
+  return f
+ if kind=='innovation':
+  idx=(ROOT/'index.html').read_text();names={}
+  for p in re.split(r'<section class="innovation-section" id="section-',idx)[1:]:
+   sid=p.split('"')[0];h=re.search(r'<h2[^>]*>(.*?)</h2>',p)
+   if h:names[sid]=re.sub('<[^>]+>','',h.group(1)).strip()
+  fm={}
+  for sid,n in names.items():
+   sp=ROOT/('section-%s.html'%sid)
+   if sp.exists():
+    for x in re.findall(r'href="([^"#]+\.html)"',sp.read_text()):fm.setdefault(x,n)
+  return lambda item:fm.get(item['url'].split('/')[-1].split('#')[0])
+ return lambda item:None
+def fill_sections(folder,kind):
+ """Add item['section'] to items that lack one. Never overwrites; lists items it cannot verify."""
+ p=ROOT/folder/'assets/data/publication-manifest.json';m=json.loads(p.read_text());res=section_resolver(folder,kind);unres=[]
+ for item in m['items']:
+  if item.get('section'):continue
+  sec=res(item)
+  if sec:item['section']=sec
+  else:unres.append(item['id'])
+ p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+ if unres:print('SECTION UNRESOLVED',folder,unres)
 def sync(folder,base,journal=False):
  p=ROOT/folder/'assets/data/publication-manifest.json';m=json.loads(p.read_text());items=m['items'];by={i['url']:i for i in items}
  for f in (ROOT/folder).glob('*.html'):
@@ -57,5 +89,10 @@ def sync(folder,base,journal=False):
  # This field records content freshness. Manifest-only commits do not advance it.
  m['manifest_policy']='Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.'
  p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n');print(p.relative_to(ROOT),latest,len(items))
-if (ROOT/'journal-monday').is_dir():sync('journal-monday','https://insight2u.github.io/macro-research-hub/journal-monday/',True)
-else:sync('.','https://insight2u.github.io/innovation-magazine/')
+if (ROOT/'journal-monday').is_dir():
+ sync('journal-monday','https://insight2u.github.io/macro-research-hub/journal-monday/',True)
+ fill_sections('journal-monday','journal')
+ fill_sections('.','macro')
+else:
+ sync('.','https://insight2u.github.io/innovation-magazine/')
+ fill_sections('.','innovation')
