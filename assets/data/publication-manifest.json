@@ -187,12 +187,22 @@
       "status": "published",
       "modified_at": "2026-11-30T02:01:10+09:00",
       "section": "오늘의 혁신"
+    },
+    {
+      "id": "innovation-cartoon-20261130",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261130.html",
+      "published_at": "2026-11-30T08:02:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "오늘의 만평"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
   "cartoon": {
-    "date": "2026-11-29",
-    "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261129.html",
+    "date": "2026-11-30",
+    "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261130.html",
     "image_host": "Google Drive",
     "status": "published"
   },
