@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T18:34:48+09:00",
+  "checked_at": "2026-11-29T19:34:28+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -15,6 +15,12 @@
   },
   "items": [
     {
+      "title": "文 전 대통령 \"민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-29T19:14:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887734"
+    },
+    {
       "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
       "publisher": "뉴시스",
       "published_at": "2026-11-29T17:44:40+09:00",
@@ -23,44 +29,38 @@
     {
       "title": "조국혁신당, 창당 1000일 제2창당 선언…“민주당 반개혁 지역구 30곳서 경쟁”",
       "publisher": "서울신문",
-      "published_at": "2026-11-29T17:30:00+09:00",
+      "published_at": "2026-11-29T17:30:34+09:00",
       "url": "https://www.seoul.co.kr/news/politics/2026/11/29/20261129500085"
     },
     {
       "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\"",
       "publisher": "머니투데이",
-      "published_at": "2026-11-29T17:09:00+09:00",
+      "published_at": "2026-11-29T17:09:32+09:00",
       "url": "https://www.mt.co.kr/politics/2026/11/29/2026112915575064980"
     },
     {
       "title": "창당 1천일 혁신당 \"與와 경쟁·국힘 심판…내란격퇴연합 복원\"",
       "publisher": "연합뉴스",
-      "published_at": "2026-11-29T16:54:00+09:00",
+      "published_at": "2026-11-29T16:54:10+09:00",
       "url": "https://www.yna.co.kr/view/AKR20261129040800001"
     },
     {
       "title": "신장식 \"혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다\"",
       "publisher": "아주경제",
-      "published_at": "2026-11-29T16:33:00+09:00",
+      "published_at": "2026-11-29T16:33:25+09:00",
       "url": "https://www.ajunews.com/view/20261129160549914"
     },
     {
       "title": "조국 \"李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시\"",
       "publisher": "아주경제",
-      "published_at": "2026-11-29T15:59:00+09:00",
+      "published_at": "2026-11-29T15:59:11+09:00",
       "url": "https://www.ajunews.com/view/20261129154043852"
     },
     {
-      "title": "혁신당 \"曺, 사법 정치화로 독립성 훼손…韓판결, 탄핵과 무관\"",
-      "publisher": "연합뉴스",
-      "published_at": "2026-11-29T12:18:00+09:00",
-      "url": "https://www.yna.co.kr/view/AKR20261129026100001"
-    },
-    {
-      "title": "조국혁신당 \"조희대 탄핵 사유에 대법원 판결 내용 없어…단체 행동은 정치 개입\"",
+      "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic]",
       "publisher": "뉴시스",
-      "published_at": "2026-11-29T11:30:57+09:00",
-      "url": "https://www.newsis.com/view/NISX20261129_0003887536"
+      "published_at": "2026-11-29T14:40:46+09:00",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887647"
     }
   ]
 }
