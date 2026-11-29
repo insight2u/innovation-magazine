@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-29T15:34:13+09:00",
+  "updated_at": "2026-11-29T16:23:58.064697+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 6,
@@ -67,5 +67,12 @@
       "status": "published"
     }
   ],
-  "note": "11/29 신규6편·6개섹션. 사건11/26·27·29 구별. 원문사진 재사용 없음. 기사별 관련영상 내용검증·오늘자 만평·Facebook·팟캐스트 발행은 미완료이며 본6편으로 전매체 일일 요건 충족을 뜻하지 않음."
+  "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
+  "cartoon": {
+    "date": "2026-11-29",
+    "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261129.html",
+    "image_host": "Google Drive",
+    "status": "published"
+  },
+  "related_video_articles": 3
 }
