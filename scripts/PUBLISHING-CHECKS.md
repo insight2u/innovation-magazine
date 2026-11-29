@@ -12,3 +12,5 @@ Before every publication:
 Publish through `scripts/publish-checked.sh origin HEAD:main`, which runs the title gate and whitespace check before pushing. Do not rely on Git hooks: the execution environment can disable them. Preserve media on Drive and do not copy new large media into this repository.
 
 Image credit standard: description, creator, provider, rights, verified original URL, and edits. Use `article-image-credit.py` only with inspected rights evidence. Preserve existing captions and merge manually rather than duplicate. A publicly viewable image is not automatically reusable. Keep illustration vs documentary-photo qualifications.
+
+Innovation diagram treatment approved2026-11-29 23:46: one small white/gray/teal concept/procedure table per argument, desktop70% up to560px, phone94%, labels/captions at least12px. Illustrations76% up to600px, phone94%. Documentary photos/videos remain distinct. Preserve old figures privately. Run editorial-figure-gate.py. Approval does not extend to Macro.
