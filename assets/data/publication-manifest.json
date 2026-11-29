@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T02:01:10+09:00",
+  "updated_at": "2026-11-30T03:24:32+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -181,7 +181,7 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-11-30T02:01:10+09:00",
+  "last_content_modified_at": "2026-11-30T03:24:32+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 16,
