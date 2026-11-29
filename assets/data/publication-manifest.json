@@ -20,7 +20,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "오늘의 혁신"
     },
     {
       "id": "innovation-housing-money-design-20261129",
@@ -30,7 +31,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "정책을 읽다"
     },
     {
       "id": "innovation-impeachment-two-stages-20261129",
@@ -40,7 +42,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "국회와 제도"
     },
     {
       "id": "innovation-investor-protection-tools-20261129",
@@ -50,7 +53,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "쟁점과 검증"
     },
     {
       "id": "innovation-thousand-days-alliance-20261129",
@@ -60,7 +64,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "사람과 기록"
     },
     {
       "id": "innovation-gangwon-debt-questions-20261129",
@@ -70,7 +75,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "지역과 역사"
     },
     {
       "id": "innovation-suncheon-regional-20261127",
@@ -80,7 +86,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "지역과 역사"
     },
     {
       "id": "innovation-ai-rights-beyond-slogan-20261128",
@@ -90,7 +97,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "오늘의 혁신"
     },
     {
       "id": "innovation-party-identity-20261127",
@@ -100,7 +108,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "사람과 기록"
     },
     {
       "id": "innovation-cartoon-20261129",
@@ -120,7 +129,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "정책을 읽다"
     },
     {
       "id": "innovation-public-land-housing-20261127",
@@ -130,7 +140,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "정책을 읽다"
     },
     {
       "id": "innovation-impeachment-calendar-20261127",
@@ -140,7 +151,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "오늘의 혁신"
     },
     {
       "id": "innovation-young-merchants-law-20261127",
@@ -150,7 +162,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "국회와 제도"
     },
     {
       "id": "innovation-protection-claim-check-20261127",
@@ -160,7 +173,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "쟁점과 검증"
     },
     {
       "id": "innovation-housing-capacity-assumptions-20261128",
@@ -170,7 +184,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00"
+      "modified_at": "2026-11-30T02:01:10+09:00",
+      "section": "오늘의 혁신"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
