@@ -1,35 +1,71 @@
 {
   "schema_version": "1.0",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-28T23:07:00+09:00",
+  "updated_at": "2026-11-29T15:34:13+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 2,
-    "article_pages_published": 2,
+    "article_topics_published": 6,
+    "article_pages_published": 6,
     "languages": [
       "ko"
     ]
   },
   "items": [
     {
-      "id": "innovation-housing-capacity-assumptions-20261128",
-      "date": "2026-11-28",
-      "url": "https://insight2u.github.io/innovation-magazine/innovation-housing-capacity-assumptions-20261128.html",
-      "published_at": "2026-11-28T23:07:00+09:00",
+      "id": "innovation-five-party-proposal-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-five-party-proposal-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published"
     },
     {
-      "id": "innovation-ai-rights-beyond-slogan-20261128",
-      "date": "2026-11-28",
-      "url": "https://insight2u.github.io/innovation-magazine/innovation-ai-rights-beyond-slogan-20261128.html",
-      "published_at": "2026-11-28T23:07:00+09:00",
+      "id": "innovation-housing-money-design-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-housing-money-design-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "innovation-impeachment-two-stages-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-impeachment-two-stages-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "innovation-investor-protection-tools-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-investor-protection-tools-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "innovation-thousand-days-alliance-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-thousand-days-alliance-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "innovation-gangwon-debt-questions-20261129",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-gangwon-debt-questions-20261129.html",
+      "published_at": "2026-11-29T15:34:13+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published"
     }
   ],
-  "note": "11/28 신규 분석2편. 인용 사건11/25·27과 신규 작성일을 구분. 기존 기사 날짜 변경 없음."
+  "note": "11/29 신규6편·6개섹션. 사건11/26·27·29 구별. 원문사진 재사용 없음. 기사별 관련영상 내용검증·오늘자 만평·Facebook·팟캐스트 발행은 미완료이며 본6편으로 전매체 일일 요건 충족을 뜻하지 않음."
 }
