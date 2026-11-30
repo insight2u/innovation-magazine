@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T10:13:17+09:00",
+  "checked_at": "2026-11-30T17:30:52+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,40 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 11,
+    "verified_pages": 14,
     "errors": []
   },
   "items": [
+    {
+      "title": "개혁신당 이기인, '曺 탄핵 반대' 단식…\"집권당 이성 되찾고 자성\" 촉구",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-30T17:12:25+09:00",
+      "url": "https://www.newsis.com/view/NISX20261130_0003889120"
+    },
+    {
+      "title": "[속보]이기인 개혁신당 비대위원장, '조희대 탄핵' 반대 단식 돌입",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-30T16:26:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261130_0003889031"
+    },
+    {
+      "title": "개혁신당 \"확실한 '경기남부' 정당으로 세울 것\"…경기남부 전략 발표",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-30T11:14:23+09:00",
+      "url": "https://www.newsis.com/view/NISX20261130_0003888456"
+    },
+    {
+      "title": "개혁신당, ‘반도체 벨트’ 총선 10석 도전…경기남부에 깃발",
+      "publisher": "서울신문",
+      "published_at": "2026-11-30T10:51:46+09:00",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500085"
+    },
+    {
+      "title": "조국혁신당 \"진보 5당 연대, 12월3일 조희대 탄핵안 의결로 이어져야\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-11-30T10:28:13+09:00",
+      "url": "https://www.newsis.com/view/NISX20261130_0003888251"
+    },
     {
       "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
       "publisher": "뉴시스",
@@ -31,36 +61,6 @@
       "publisher": "서울신문",
       "published_at": "2026-11-29T17:30:34+09:00",
       "url": "https://www.seoul.co.kr/news/politics/2026/11/29/20261129500085"
-    },
-    {
-      "title": "文, 조국혁신당에 \"민주당과 통합 주저말고 단결 이끌어달라\"",
-      "publisher": "머니투데이",
-      "published_at": "2026-11-29T17:09:32+09:00",
-      "url": "https://www.mt.co.kr/politics/2026/11/29/2026112915575064980"
-    },
-    {
-      "title": "창당 1천일 혁신당 \"與와 경쟁·국힘 심판…내란격퇴연합 복원\"",
-      "publisher": "연합뉴스",
-      "published_at": "2026-11-29T16:54:10+09:00",
-      "url": "https://www.yna.co.kr/view/AKR20261129040800001"
-    },
-    {
-      "title": "신장식 \"혁신당, 4대 혁신 통해 발돋움…민주·진보 진영 구하겠다\"",
-      "publisher": "아주경제",
-      "published_at": "2026-11-29T16:33:25+09:00",
-      "url": "https://www.ajunews.com/view/20261129160549914"
-    },
-    {
-      "title": "조국 \"李 정부 성공·정권 재창출 이어가야…민생·복지 대연합 제시\"",
-      "publisher": "아주경제",
-      "published_at": "2026-11-29T15:59:11+09:00",
-      "url": "https://www.ajunews.com/view/20261129154043852"
-    },
-    {
-      "title": "조국혁신당 \"진보 5당 조희대 탄핵추진단 구성…3일 소추안 의결하자\" [뉴시스Pic]",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-29T14:40:46+09:00",
-      "url": "https://www.newsis.com/view/NISX20261129_0003887647"
     }
   ]
 }
