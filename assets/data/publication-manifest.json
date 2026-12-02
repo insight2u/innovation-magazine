@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Asia/Seoul",
   "updated_at": "2026-12-01T21:45:06+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 7,
-    "article_pages_published": 7,
+    "article_topics_published": 5,
+    "article_pages_published": 5,
     "languages": [
       "ko"
     ]
@@ -373,6 +373,61 @@
       "status": "published",
       "modified_at": "2026-12-01T21:45:06+09:00",
       "section": "오늘의 기사"
+    },
+    {
+      "id": "innovation-cho-independent-path-gwangju-20261202",
+      "date": "2026-12-02",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cho-independent-path-gwangju-20261202.html",
+      "published_at": "2026-12-02T11:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "사람과 기록"
+    },
+    {
+      "id": "innovation-party-rename-songpa-20261202",
+      "date": "2026-12-02",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-party-rename-songpa-20261202.html",
+      "published_at": "2026-12-02T11:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "송파구"
+    },
+    {
+      "id": "innovation-budget-deal-anatomy-20261202",
+      "date": "2026-12-02",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-budget-deal-anatomy-20261202.html",
+      "published_at": "2026-12-02T11:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "정책을 읽다"
+    },
+    {
+      "id": "innovation-choheedae-impeachment-clock-20261202",
+      "date": "2026-12-02",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-choheedae-impeachment-clock-20261202.html",
+      "published_at": "2026-12-02T11:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "쟁점과 검증"
+    },
+    {
+      "id": "innovation-budget-deal-three-demands-20261202",
+      "date": "2026-12-02",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-budget-deal-three-demands-20261202.html",
+      "published_at": "2026-12-02T11:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "오늘의 기사"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -386,8 +441,8 @@
   "last_content_modified_at": "2026-12-01T21:45:06+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 33,
-    "article_pages": 33,
+    "article_topics": 38,
+    "article_pages": 38,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
