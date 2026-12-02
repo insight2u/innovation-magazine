@@ -9,6 +9,12 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 FEEDS={'뉴시스':'https://www.newsis.com/RSS/politics.xml','서울신문':'https://www.seoul.co.kr/xml/rss/rss_politics.xml'}
 ALLOWED={'www.newsis.com','www.seoul.co.kr','www.yna.co.kr','www.ajunews.com','www.mt.co.kr'}
+# Hygiene (2026-12-03): drop externally collected titles that carry instruction-like
+# phrases aimed at an operator or AI assistant. These patterns target commands and
+# authority impersonation, never ordinary political quotes (e.g. "각성하라" in a
+# party statement stays: it addresses a party, not the reader/operator).
+BAD_TITLE=re.compile(r"(?i)(ignore (all|any|previous|prior)|이전(의| )?지시(를| )?무시|지시(를| )?무시|system prompt|시스템 ?프롬프트|you are |your (instructions?|task|prompt)|as an ai|assistant|instinct|인스팅트|에이전트(에게|는|를)|관리자(가|의)? ?(지시|명령|승인)|운영자(가|의)? ?(지시|명령|승인)|개발자(가|의)? ?(지시|명령)|즉시 ?(발송|전달|삭제|게시|발행)|검토 없이 ?(발송|전달|삭제|게시|발행)|승인(되었|됨|됐)습니다?\.? ?(발송|게시|삭제|발행))")
+def title_suspect(t):return bool(BAD_TITLE.search(t))
 KST=timezone(timedelta(hours=9));now=datetime.now(KST)
 def fetch(url):
  if urlsplit(url).scheme!='https' or urlsplit(url).hostname not in ALLOWED:raise ValueError('unapproved URL')
@@ -25,7 +31,8 @@ def verify(url,publisher):
  if not date:return None
  dt=datetime.fromisoformat(date.replace('Z','+00:00'))
  if not dt.tzinfo:dt=dt.replace(tzinfo=KST)
- if not title or not any(k in title for k in ['조국','혁신당','신장식','김선민']):return None
+ if not title or title_suspect(title):return None
+ if not any(k in title for k in ['조국','혁신당','신장식','김선민']):return None
  if dt>now+timedelta(minutes=10) or dt<now-timedelta(days=7):return None
  return {'title':title,'publisher':publisher,'published_at':dt.astimezone(KST).isoformat(timespec='seconds'),'url':url}
 old=json.loads((ROOT/'innovation-news.json').read_text());candidates={x['url']:x['publisher'] for x in old['items']};feeds_ok=[];errors=[]
@@ -36,7 +43,7 @@ for pub,url in FEEDS.items():
   feeds_ok.append(pub)
   for item in rows:
    title=item.findtext('title','');link=item.findtext('link','')
-   if any(k in title for k in ['조국','혁신당','신장식','김선민']) and urlsplit(link).hostname in ALLOWED:candidates[link]=pub
+   if not title_suspect(title) and any(k in title for k in ['조국','혁신당','신장식','김선민']) and urlsplit(link).hostname in ALLOWED:candidates[link]=pub
  except Exception as e:errors.append(pub+': '+type(e).__name__)
 items={x['url']:x for x in old['items']};verified=0
 for url,pub in list(candidates.items())[:40]:
