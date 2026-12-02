@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-01T21:45:06+09:00",
+  "updated_at": "2026-12-02T11:23:10+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 5,
@@ -382,7 +382,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-02T11:23:10+09:00",
       "section": "사람과 기록"
     },
     {
@@ -393,7 +393,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-02T11:23:10+09:00",
       "section": "송파구"
     },
     {
@@ -404,7 +404,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-02T11:23:10+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -415,7 +415,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-02T11:23:10+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -426,7 +426,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-02T11:23:10+09:00",
       "section": "오늘의 기사"
     }
   ],
@@ -438,7 +438,7 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-01T21:45:06+09:00",
+  "last_content_modified_at": "2026-12-02T11:23:10+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 38,
