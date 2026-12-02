@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T13:53:21+09:00",
+  "checked_at": "2026-12-03T07:45:48+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,24 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 \"거대 양당 밀실 야합 규탄…예산안 찬성할 수 없어 기권\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-02T22:18:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261202_0003893265"
+    },
+    {
+      "title": "국힘 의원들, '曺 탄핵 반대' 단식 3일차 개혁신당 이기인 격려 방문",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-02T22:16:23+09:00",
+      "url": "https://www.newsis.com/view/NISX20261202_0003893262"
+    },
+    {
+      "title": "조국혁신당, 법관대표회의 의장 경찰 고발…\"집단행동 종용\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-02T18:48:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261202_0003892662"
+    },
     {
       "title": "혁신당 \"의회는 독식, 협치는 징계…민주당 각성하라\"",
       "publisher": "뉴시스",
@@ -43,24 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-11-30T16:26:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261130_0003889031"
-    },
-    {
-      "title": "개혁신당 \"확실한 '경기남부' 정당으로 세울 것\"…경기남부 전략 발표",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-30T11:14:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261130_0003888456"
-    },
-    {
-      "title": "개혁신당, ‘반도체 벨트’ 총선 10석 도전…경기남부에 깃발",
-      "publisher": "서울신문",
-      "published_at": "2026-11-30T10:51:46+09:00",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500085"
-    },
-    {
-      "title": "조국혁신당 \"진보 5당 연대, 12월3일 조희대 탄핵안 의결로 이어져야\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-30T10:28:13+09:00",
-      "url": "https://www.newsis.com/view/NISX20261130_0003888251"
     }
   ]
 }
