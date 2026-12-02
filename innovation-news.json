@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T07:21:18+09:00",
+  "checked_at": "2026-12-02T13:53:21+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,28 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 11,
     "errors": []
   },
   "items": [
+    {
+      "title": "혁신당 \"의회는 독식, 협치는 징계…민주당 각성하라\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-02T11:27:02+09:00",
+      "url": "https://www.newsis.com/view/NISX20261202_0003892297"
+    },
+    {
+      "title": "[계엄 2년]②與, 조국혁신당과 갈등에 내분도…계엄 극복 못한 국힘, 내홍 시달려",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-02T05:04:25+09:00",
+      "url": "https://www.newsis.com/view/NISX20261201_0003890850"
+    },
+    {
+      "title": "국힘 의원들, '曺 탄핵 반대' 단식 2일차 개혁신당 이기인 격려 방문",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-01T21:58:25+09:00",
+      "url": "https://www.newsis.com/view/NISX20261201_0003891480"
+    },
     {
       "title": "개혁신당 이기인, '曺 탄핵 반대' 단식…\"집권당 이성 되찾고 자성\" 촉구",
       "publisher": "뉴시스",
@@ -43,24 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-11-30T10:28:13+09:00",
       "url": "https://www.newsis.com/view/NISX20261130_0003888251"
-    },
-    {
-      "title": "조국혁신당 \"與, 연대·통합을 거래 수단으로 써…내란청산·개혁 앞에 무기력\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-29T19:38:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261129_0003887785"
-    },
-    {
-      "title": "文 전 대통령 \"민주개혁 진영 하나 돼야…조국혁신당에도 각별한 마음\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-29T19:14:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261129_0003887734"
-    },
-    {
-      "title": "조국혁신당, 창당 1000일 제2창당 선언…“민주당 반개혁 지역구 30곳서 경쟁”",
-      "publisher": "서울신문",
-      "published_at": "2026-11-29T17:30:34+09:00",
-      "url": "https://www.seoul.co.kr/news/politics/2026/11/29/20261129500085"
     }
   ]
 }
