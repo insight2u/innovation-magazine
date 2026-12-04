@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t1 d1">
+<title id="t1">그림 1. 인사청문 준비단 설명 기준 학력·이력 연표</title>
+<desc id="d1">1992년 원광보건대 입학, 1995년 7월 전역, 1996년 3월 복학, 1997년 2월 졸업, 1997년 3월 연세대 원주캠퍼스 편입, 1998년 2학기 복수전공, 2000년 8월 졸업을 순서대로 그린 연표</desc>
+<rect width="900" height="360" fill="#fbf8f1"/>
+<text x="30" y="40" font-family="sans-serif" font-size="20" font-weight="700" fill="#1b2a41">그림 1. 학력 연표 (준비단 설명 보도 기준)</text>
+<line x1="60" y1="190" x2="840" y2="190" stroke="#1b2a41" stroke-width="5" stroke-linecap="round"/>
+<g font-family="sans-serif" font-size="15" fill="#1b2a41" text-anchor="middle">
+<circle cx="80" cy="190" r="11" fill="#e8662b"/><text x="80" y="165" font-weight="700">1992.2</text><text x="80" y="228">고교 졸업</text><text x="80" y="248">원광보건대 입학</text>
+<circle cx="230" cy="190" r="11" fill="#1b2a41"/><text x="230" y="165" font-weight="700">1995.7</text><text x="230" y="228">전역</text>
+<circle cx="360" cy="190" r="11" fill="#1b2a41"/><text x="360" y="165" font-weight="700">1996.3</text><text x="360" y="228">보건대 복학</text><text x="360" y="248">(수능·편입 준비 병행)</text>
+<circle cx="490" cy="190" r="11" fill="#e8662b"/><text x="490" y="165" font-weight="700">1997.2</text><text x="490" y="228">원광보건대 졸업</text>
+<circle cx="580" cy="190" r="11" fill="#e8662b"/><text x="580" y="130" font-weight="700">1997.3</text><text x="580" y="150">연세대 원주 편입</text>
+<circle cx="690" cy="190" r="11" fill="#1b2a41"/><text x="690" y="165" font-weight="700">1998 2학기</text><text x="690" y="228">신촌 복수전공</text><text x="690" y="248">시작</text>
+<circle cx="810" cy="190" r="11" fill="#e8662b"/><text x="810" y="165" font-weight="700">2000.8</text><text x="810" y="228">연세대 졸업</text>
+</g>
+<rect x="30" y="285" width="840" height="50" rx="8" fill="#fff" stroke="#c9bfa8"/>
+<text x="450" y="306" font-family="sans-serif" font-size="14" fill="#444" text-anchor="middle">청문요청안에는 원광보건대 졸업이 빠졌고, 연세대 입학은 1996년 3월로 적혔습니다.</text>
+<text x="450" y="324" font-family="sans-serif" font-size="12" fill="#666" text-anchor="middle">(준비단: 편입 시 96학번 부여에 따른 착오) 학교 기록 원문은 직접 확인하지 못했습니다.</text>
+</svg>
