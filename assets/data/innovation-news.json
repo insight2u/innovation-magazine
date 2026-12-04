@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T06:20:36+09:00",
+  "checked_at": "2026-12-04T23:30:10+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "차기 정치 지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-04T13:02:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261204_0003895915"
+    },
     {
       "title": "조국혁신당 \"거대 양당 밀실 야합 규탄…예산안 찬성할 수 없어 기권\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-11-30T17:12:25+09:00",
       "url": "https://www.newsis.com/view/NISX20261130_0003889120"
-    },
-    {
-      "title": "[속보]이기인 개혁신당 비대위원장, '조희대 탄핵' 반대 단식 돌입",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-30T16:26:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261130_0003889031"
     }
   ]
 }
