@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T00:54:13+09:00",
+  "updated_at": "2026-12-05T00:57:53+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 1,
@@ -511,7 +511,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T00:54:13+09:00",
+      "modified_at": "2026-12-05T00:57:53+09:00",
       "section": "쟁점과 검증"
     }
   ],
@@ -523,7 +523,7 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-05T00:54:13+09:00",
+  "last_content_modified_at": "2026-12-05T00:57:53+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 46,
