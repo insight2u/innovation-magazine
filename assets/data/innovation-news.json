@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T23:30:10+09:00",
+  "checked_at": "2026-12-06T08:32:06+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,18 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
-    "errors": []
+    "verified_pages": 8,
+    "errors": [
+      "www.dailian.co.kr: ValueError"
+    ]
   },
   "items": [
+    {
+      "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?",
+      "publisher": "데일리안",
+      "published_at": "2026-12-06T08:10:00+09:00",
+      "url": "https://www.dailian.co.kr/news/view/1723598/"
+    },
     {
       "title": "차기 정치 지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
       "publisher": "뉴시스",
@@ -55,12 +63,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-01T21:58:25+09:00",
       "url": "https://www.newsis.com/view/NISX20261201_0003891480"
-    },
-    {
-      "title": "개혁신당 이기인, '曺 탄핵 반대' 단식…\"집권당 이성 되찾고 자성\" 촉구",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-30T17:12:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261130_0003889120"
     }
   ]
 }

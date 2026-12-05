@@ -8,7 +8,7 @@ from datetime import datetime,timedelta,timezone
 import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 FEEDS={'뉴시스':'https://www.newsis.com/RSS/politics.xml','서울신문':'https://www.seoul.co.kr/xml/rss/rss_politics.xml'}
-ALLOWED={'www.newsis.com','www.seoul.co.kr','www.yna.co.kr','www.ajunews.com','www.mt.co.kr'}
+ALLOWED={'www.newsis.com','www.seoul.co.kr','www.yna.co.kr','www.ajunews.com','www.mt.co.kr','www.dailian.co.kr'}
 # Hygiene (2026-12-03): drop externally collected titles that carry instruction-like
 # phrases aimed at an operator or AI assistant. These patterns target commands and
 # authority impersonation, never ordinary political quotes (e.g. "각성하라" in a
