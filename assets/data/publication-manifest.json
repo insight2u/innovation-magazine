@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T11:22:56+09:00",
+  "updated_at": "2026-12-06T08:39:02+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 10,
-    "article_pages_published": 10,
+    "article_topics_published": 13,
+    "article_pages_published": 13,
     "languages": [
       "ko"
     ]
@@ -622,6 +622,46 @@
       "status": "published",
       "modified_at": "2026-12-05T11:22:56+09:00",
       "section": "국회와 제도"
+    },
+    {
+      "id": "innovation-cartoon-20261206",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261206.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T07:42:05+09:00"
+    },
+    {
+      "id": "innovation-gallup-dec-week1-20261206",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-gallup-dec-week1-20261206.html",
+      "published_at": "2026-12-05T00:58:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T07:42:05+09:00"
+    },
+    {
+      "id": "innovation-impeachment-timeline-after-9th-20261206",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-impeachment-timeline-after-9th-20261206.html",
+      "published_at": "2026-12-05T00:58:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T07:42:05+09:00"
+    },
+    {
+      "id": "innovation-ai-music-copyright-gap-20261205",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-ai-music-copyright-gap-20261205.html",
+      "published_at": "2026-12-05T09:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T08:39:02+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -632,11 +672,11 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-05T11:22:56+09:00",
+  "last_content_modified_at": "2026-12-06T08:39:02+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 56,
-    "article_pages": 56,
+    "article_topics": 60,
+    "article_pages": 60,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
