@@ -1,66 +1,66 @@
 {
-  "checked_at": "2026-12-04T23:30:10+09:00",
-  "mode": "publisher-rss-verified",
-  "collection_sources": [
-    "https://www.newsis.com/RSS/politics.xml",
-    "https://www.seoul.co.kr/xml/rss/rss_politics.xml"
+ "checked_at": "2026-12-06T07:41:00+09:00",
+ "mode": "publisher-rss-verified",
+ "collection_sources": [
+  "https://www.newsis.com/RSS/politics.xml",
+  "https://www.seoul.co.kr/xml/rss/rss_politics.xml"
+ ],
+ "collection_status": {
+  "feeds_ok": [
+   "뉴시스",
+   "서울신문"
   ],
-  "collection_status": {
-    "feeds_ok": [
-      "뉴시스",
-      "서울신문"
-    ],
-    "verified_pages": 9,
-    "errors": []
+  "verified_pages": 9,
+  "errors": []
+ },
+ "items": [
+  {
+   "title": "차기 정치 지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-04T13:02:24+09:00",
+   "url": "https://www.newsis.com/view/NISX20261204_0003895915"
   },
-  "items": [
-    {
-      "title": "차기 정치 지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-04T13:02:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261204_0003895915"
-    },
-    {
-      "title": "조국혁신당 \"거대 양당 밀실 야합 규탄…예산안 찬성할 수 없어 기권\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T22:18:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003893265"
-    },
-    {
-      "title": "국힘 의원들, '曺 탄핵 반대' 단식 3일차 개혁신당 이기인 격려 방문",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T22:16:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003893262"
-    },
-    {
-      "title": "조국혁신당, 법관대표회의 의장 경찰 고발…\"집단행동 종용\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T18:48:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003892662"
-    },
-    {
-      "title": "혁신당 \"의회는 독식, 협치는 징계…민주당 각성하라\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T11:27:02+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003892297"
-    },
-    {
-      "title": "[계엄 2년]②與, 조국혁신당과 갈등에 내분도…계엄 극복 못한 국힘, 내홍 시달려",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T05:04:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261201_0003890850"
-    },
-    {
-      "title": "국힘 의원들, '曺 탄핵 반대' 단식 2일차 개혁신당 이기인 격려 방문",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-01T21:58:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261201_0003891480"
-    },
-    {
-      "title": "개혁신당 이기인, '曺 탄핵 반대' 단식…\"집권당 이성 되찾고 자성\" 촉구",
-      "publisher": "뉴시스",
-      "published_at": "2026-11-30T17:12:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261130_0003889120"
-    }
-  ]
+  {
+   "title": "조국혁신당 \"거대 양당 밀실 야합 규탄…예산안 찬성할 수 없어 기권\"",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-02T22:18:24+09:00",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893265"
+  },
+  {
+   "title": "국힘 의원들, '曺 탄핵 반대' 단식 3일차 개혁신당 이기인 격려 방문",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-02T22:16:23+09:00",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893262"
+  },
+  {
+   "title": "조국혁신당, 법관대표회의 의장 경찰 고발…\"집단행동 종용\"",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-02T18:48:24+09:00",
+   "url": "https://www.newsis.com/view/NISX20261202_0003892662"
+  },
+  {
+   "title": "혁신당 \"의회는 독식, 협치는 징계…민주당 각성하라\"",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-02T11:27:02+09:00",
+   "url": "https://www.newsis.com/view/NISX20261202_0003892297"
+  },
+  {
+   "title": "[계엄 2년]②與, 조국혁신당과 갈등에 내분도…계엄 극복 못한 국힘, 내홍 시달려",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-02T05:04:25+09:00",
+   "url": "https://www.newsis.com/view/NISX20261201_0003890850"
+  },
+  {
+   "title": "국힘 의원들, '曺 탄핵 반대' 단식 2일차 개혁신당 이기인 격려 방문",
+   "publisher": "뉴시스",
+   "published_at": "2026-12-01T21:58:25+09:00",
+   "url": "https://www.newsis.com/view/NISX20261201_0003891480"
+  },
+  {
+   "title": "개혁신당 이기인, '曺 탄핵 반대' 단식…\"집권당 이성 되찾고 자성\" 촉구",
+   "publisher": "뉴시스",
+   "published_at": "2026-11-30T17:12:25+09:00",
+   "url": "https://www.newsis.com/view/NISX20261130_0003889120"
+  }
+ ]
 }
