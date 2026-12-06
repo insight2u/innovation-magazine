@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T08:32:06+09:00",
+  "checked_at": "2026-12-06T09:33:02+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -11,9 +11,7 @@
       "서울신문"
     ],
     "verified_pages": 8,
-    "errors": [
-      "www.dailian.co.kr: ValueError"
-    ]
+    "errors": []
   },
   "items": [
     {
