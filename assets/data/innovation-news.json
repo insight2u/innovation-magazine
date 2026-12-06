@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T09:33:02+09:00",
+  "checked_at": "2026-12-06T16:38:25+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,28 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 11,
     "errors": []
   },
   "items": [
+    {
+      "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안",
+      "publisher": "서울신문",
+      "published_at": "2026-12-06T15:26:54+09:00",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500077"
+    },
+    {
+      "title": "조국혁신당 \"7일 조국 독도 방문 일정 연기…기상 악화, 안전 이유\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-06T14:16:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261206_0003897510"
+    },
+    {
+      "title": "신장식, 與에 \"10일 曺탄핵안 의결하자…개혁·민생 입법도 연내 처리\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-06T12:50:55+09:00",
+      "url": "https://www.newsis.com/view/NISX20261206_0003897454"
+    },
     {
       "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?",
       "publisher": "데일리안",
@@ -43,24 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-02T18:48:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261202_0003892662"
-    },
-    {
-      "title": "혁신당 \"의회는 독식, 협치는 징계…민주당 각성하라\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T11:27:02+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003892297"
-    },
-    {
-      "title": "[계엄 2년]②與, 조국혁신당과 갈등에 내분도…계엄 극복 못한 국힘, 내홍 시달려",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T05:04:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261201_0003890850"
-    },
-    {
-      "title": "국힘 의원들, '曺 탄핵 반대' 단식 2일차 개혁신당 이기인 격려 방문",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-01T21:58:25+09:00",
-      "url": "https://www.newsis.com/view/NISX20261201_0003891480"
     }
   ]
 }
