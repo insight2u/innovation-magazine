@@ -38,6 +38,10 @@ for n in names:
         tag=head[m.start():e+2] if e>0 else head[m.start():m.start()+400]
         if not META_RE.fullmatch(tag):
             fail.append(f'{n}: unparseable meta tag {tag[:90]}');break
+    # 4. double-escaped entities inside meta content (would render literally on share cards)
+    for m in re.finditer(r'<meta content="([^"]*)"',head):
+        if '&amp;' in m.group(1):
+            fail.append(f'{n}: double-escaped entity in meta content ({m.group(1)[:60]})');break
     mm=metas(head)
     url=mm.get('og:url','')
     # 1. og:url must be this page
