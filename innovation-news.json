@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T08:30:07+09:00",
+  "checked_at": "2026-12-07T09:15:33+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,12 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-07T09:06:27+09:00",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898016"
+    },
     {
       "title": "與 '조희대 탄핵' 시동에 野 대응 수위 높여 …국힘, 개혁신당과 공동 전선 가능성",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-02T22:18:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261202_0003893265"
-    },
-    {
-      "title": "국힘 의원들, '曺 탄핵 반대' 단식 3일차 개혁신당 이기인 격려 방문",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T22:16:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003893262"
     }
   ]
 }
