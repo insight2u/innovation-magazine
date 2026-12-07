@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T09:15:33+09:00",
+  "checked_at": "2026-12-07T11:08:43+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,12 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 \"10일 曺탄핵안 처리하자…與, 탄핵 추진 관련 입장 후퇴\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-07T10:52:29+09:00",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898310"
+    },
     {
       "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-04T13:02:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261204_0003895915"
-    },
-    {
-      "title": "조국혁신당 \"거대 양당 밀실 야합 규탄…예산안 찬성할 수 없어 기권\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-02T22:18:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261202_0003893265"
     }
   ]
 }
