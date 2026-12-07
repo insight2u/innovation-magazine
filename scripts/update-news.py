@@ -11,6 +11,9 @@ FEEDS={'뉴시스':'https://www.newsis.com/RSS/politics.xml','서울신문':'htt
 ALLOWED={'www.newsis.com','www.seoul.co.kr','www.yna.co.kr','www.ajunews.com','www.mt.co.kr','www.dailian.co.kr'}
 # m.dailian.co.kr: www.dailian.co.kr 302-redirects article pages to its own mobile host.
 ALLOWED.add('m.dailian.co.kr')
+# 2026-12-07: hani.co.kr article pages are accepted only through verify() (og:title, pub time, party keyword); no feed is read.
+ALLOWED.add('www.hani.co.kr')
+SEED={'https://www.hani.co.kr/arti/politics/politics_general/1290772.html':'한겨레'}
 # Hygiene (2026-12-03): drop externally collected titles that carry instruction-like
 # phrases aimed at an operator or AI assistant. These patterns target commands and
 # authority impersonation, never ordinary political quotes (e.g. "각성하라" in a
@@ -37,7 +40,7 @@ def verify(url,publisher):
  if not any(k in title for k in ['조국','혁신당','신장식','김선민']):return None
  if dt>now+timedelta(minutes=10) or dt<now-timedelta(days=7):return None
  return {'title':title,'publisher':publisher,'published_at':dt.astimezone(KST).isoformat(timespec='seconds'),'url':url}
-old=json.loads((ROOT/'innovation-news.json').read_text());candidates={x['url']:x['publisher'] for x in old['items']};feeds_ok=[];errors=[]
+old=json.loads((ROOT/'innovation-news.json').read_text());candidates={x['url']:x['publisher'] for x in old['items']};candidates.update(SEED);feeds_ok=[];errors=[]
 for pub,url in FEEDS.items():
  try:
   doc=ET.fromstring(fetch(url));rows=doc.findall('.//item')

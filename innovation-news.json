@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T11:08:43+09:00",
+  "checked_at": "2026-12-07T13:45:45+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -33,6 +33,12 @@
       "url": "https://www.newsis.com/view/NISX20261206_0003897667"
     },
     {
+      "title": "조국 “내란격퇴연합 와해 중…민생·복지 대연합 만들어야”",
+      "publisher": "한겨레",
+      "published_at": "2026-12-06T19:32:00+09:00",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1290772.html"
+    },
+    {
       "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안",
       "publisher": "서울신문",
       "published_at": "2026-12-06T15:26:54+09:00",
@@ -55,12 +61,6 @@
       "publisher": "데일리안",
       "published_at": "2026-12-06T08:10:00+09:00",
       "url": "https://www.dailian.co.kr/news/view/1723598/"
-    },
-    {
-      "title": "차기 정치 지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-04T13:02:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261204_0003895915"
     }
   ]
 }
