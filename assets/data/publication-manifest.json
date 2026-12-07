@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T07:38:42+09:00",
+  "updated_at": "2026-12-08T07:40:34+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 2,
@@ -731,7 +731,29 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T07:36:20+09:00"
+      "modified_at": "2026-12-08T07:40:34+09:00"
+    },
+    {
+      "id": "innovation-verify-realmeter-hyukshin-86-three-fold-20261208",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-verify-realmeter-hyukshin-86-three-fold-20261208.html",
+      "published_at": "2026-12-08T07:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T07:40:34+09:00",
+      "section": "쟁점과 검증"
+    },
+    {
+      "id": "innovation-assembly-impeachment-caucus-moved-up-dec8-20261208",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-impeachment-caucus-moved-up-dec8-20261208.html",
+      "published_at": "2026-12-08T07:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T07:40:34+09:00",
+      "section": "국회와 제도"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -742,11 +764,11 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-08T07:38:42+09:00",
+  "last_content_modified_at": "2026-12-08T07:40:34+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 67,
-    "article_pages": 67,
+    "article_topics": 69,
+    "article_pages": 69,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
