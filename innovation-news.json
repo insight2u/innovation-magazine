@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T13:45:45+09:00",
+  "checked_at": "2026-12-07T18:08:47+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,12 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당, 연이은 법관 성명에 \"민주당 조희대 탄핵 일정 빨리 확정해야\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-07T17:35:05+09:00",
+      "url": "https://www.newsis.com/view/NISX20261207_0003899221"
+    },
     {
       "title": "조국혁신당 \"10일 曺탄핵안 처리하자…與, 탄핵 추진 관련 입장 후퇴\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-06T12:50:55+09:00",
       "url": "https://www.newsis.com/view/NISX20261206_0003897454"
-    },
-    {
-      "title": "조국혁신당 '속도전' 압박에도 민주당, '曺 탄핵'에 신중 또 신중…왜?",
-      "publisher": "데일리안",
-      "published_at": "2026-12-06T08:10:00+09:00",
-      "url": "https://www.dailian.co.kr/news/view/1723598/"
     }
   ]
 }
