@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T23:29:04+09:00",
+  "checked_at": "2026-12-09T08:33:27+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "국힘, 與 '조희대 탄핵' 추진에 필버·장외투쟁 총력전…개혁신당과 연대도",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-09T05:00:00+09:00",
+      "url": "https://www.newsis.com/view/NISX20261208_0003900956"
+    },
     {
       "title": "조국혁신당 \"與, 曺탄핵 지연시키면 동의 어려워…신속 의결해야\"(종합)",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-07T05:00:00+09:00",
       "url": "https://www.newsis.com/view/NISX20261206_0003897667"
-    },
-    {
-      "title": "조국 “내란격퇴연합 와해 중…민생·복지 대연합 만들어야”",
-      "publisher": "한겨레",
-      "published_at": "2026-12-06T19:32:00+09:00",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1290772.html"
     }
   ]
 }
