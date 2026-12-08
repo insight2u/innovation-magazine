@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T17:03:36+09:00",
+  "checked_at": "2026-12-08T18:08:48+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,12 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 \"與, 曺탄핵 지연시키면 동의 어려워…신속 의결해야\"(종합)",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-08T17:55:23+09:00",
+      "url": "https://www.newsis.com/view/NISX20261208_0003900900"
+    },
     {
       "title": "조국혁신당 \"曺탄핵안 10일 처리하자…민주·진보4당 공감대 확인\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "한겨레",
       "published_at": "2026-12-06T19:32:00+09:00",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1290772.html"
-    },
-    {
-      "title": "신장식 “與, 개혁 우물쭈물 말라”…정기국회 끝날 曺 탄핵안 발의 제안",
-      "publisher": "서울신문",
-      "published_at": "2026-12-06T15:26:54+09:00",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500077"
     }
   ]
 }
