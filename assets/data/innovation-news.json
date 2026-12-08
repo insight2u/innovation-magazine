@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T11:09:38+09:00",
+  "checked_at": "2026-12-08T17:03:36+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -15,9 +15,15 @@
   },
   "items": [
     {
+      "title": "조국혁신당 \"曺탄핵안 10일 처리하자…민주·진보4당 공감대 확인\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-08T16:29:38+09:00",
+      "url": "https://www.newsis.com/view/NISX20261208_0003900706"
+    },
+    {
       "title": "조국혁신당 \"돌봄 노동자 권리 보장…불평등 해소·주거 안정법 처리해야\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-08T10:31:54+09:00",
+      "published_at": "2026-12-08T11:10:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261208_0003899912"
     },
     {
@@ -55,12 +61,6 @@
       "publisher": "서울신문",
       "published_at": "2026-12-06T15:26:54+09:00",
       "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500077"
-    },
-    {
-      "title": "조국혁신당 \"7일 조국 독도 방문 일정 연기…기상 악화, 안전 이유\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-06T14:16:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261206_0003897510"
     }
   ]
 }
