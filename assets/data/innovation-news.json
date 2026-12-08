@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T18:08:48+09:00",
+  "checked_at": "2026-12-08T21:09:44+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -7,17 +7,18 @@
   ],
   "collection_status": {
     "feeds_ok": [
-      "뉴시스",
-      "서울신문"
+      "뉴시스"
     ],
-    "verified_pages": 9,
-    "errors": []
+    "verified_pages": 8,
+    "errors": [
+      "서울신문: URLError"
+    ]
   },
   "items": [
     {
       "title": "조국혁신당 \"與, 曺탄핵 지연시키면 동의 어려워…신속 의결해야\"(종합)",
       "publisher": "뉴시스",
-      "published_at": "2026-12-08T17:55:23+09:00",
+      "published_at": "2026-12-08T19:00:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261208_0003900900"
     },
     {
