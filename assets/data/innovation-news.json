@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T13:24:01+09:00",
+  "checked_at": "2026-12-09T16:08:50+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
+    "verified_pages": 10,
     "errors": []
   },
   "items": [
+    {
+      "title": "[속보]개혁신당 이기인, '조희대 탄핵 반대 단식' 열흘 만에 중단",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-09T15:24:42+09:00",
+      "url": "https://www.newsis.com/view/NISX20261209_0003902047"
+    },
     {
       "title": "“헌법 근간 흔들어”… 與 조희대 탄핵 강행에 국민의힘·개혁신당 한 목소리",
       "publisher": "서울신문",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-08T19:00:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261208_0003900900"
-    },
-    {
-      "title": "조국혁신당 \"曺탄핵안 10일 처리하자…민주·진보4당 공감대 확인\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-08T16:29:38+09:00",
-      "url": "https://www.newsis.com/view/NISX20261208_0003900706"
     }
   ]
 }
