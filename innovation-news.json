@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T19:09:02+09:00",
+  "checked_at": "2026-12-09T23:08:50+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
+    "verified_pages": 10,
     "errors": []
   },
   "items": [
+    {
+      "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-09T22:20:23+09:00",
+      "url": "https://www.newsis.com/view/NISX20261209_0003902743"
+    },
     {
       "title": "조국혁신당 청년위원회 \"한준호, 그만 멈춰야…대통령 국정에 부담\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "서울신문",
       "published_at": "2026-12-09T10:17:18+09:00",
       "url": "https://www.seoul.co.kr/news/newsView.php?id=20261209500047"
-    },
-    {
-      "title": "[속보]국민의힘·개혁신당 \"與, '조희대 부당 탄핵' 시도 철회하라\"…공동성명 발표",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T10:02:16+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003901458"
     }
   ]
 }
