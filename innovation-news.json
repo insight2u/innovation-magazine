@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T08:33:27+09:00",
+  "checked_at": "2026-12-09T10:13:01+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,22 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
+    "verified_pages": 11,
     "errors": []
   },
   "items": [
+    {
+      "title": "국민의힘·개혁신당 \"與, '조희대 부당 탄핵' 시도 철회하라\"…공동성명 발표",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-09T10:10:09+09:00",
+      "url": "https://www.newsis.com/view/NISX20261209_0003901452"
+    },
+    {
+      "title": "[속보]국민의힘·개혁신당 \"與, '조희대 부당 탄핵' 시도 철회하라\"…공동성명 발표",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-09T10:02:16+09:00",
+      "url": "https://www.newsis.com/view/NISX20261209_0003901458"
+    },
     {
       "title": "국힘, 與 '조희대 탄핵' 추진에 필버·장외투쟁 총력전…개혁신당과 연대도",
       "publisher": "뉴시스",
@@ -49,18 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-07T10:52:29+09:00",
       "url": "https://www.newsis.com/view/NISX20261207_0003898310"
-    },
-    {
-      "title": "조국 \"정년연장법 뒷걸음, 정치 무책임…세대연대형 정년연장 추진하자\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-07T09:06:27+09:00",
-      "url": "https://www.newsis.com/view/NISX20261207_0003898016"
-    },
-    {
-      "title": "與 '조희대 탄핵' 시동에 野 대응 수위 높여 …국힘, 개혁신당과 공동 전선 가능성",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-07T05:00:00+09:00",
-      "url": "https://www.newsis.com/view/NISX20261206_0003897667"
     }
   ]
 }
