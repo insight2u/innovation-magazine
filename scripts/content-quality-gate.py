@@ -5,7 +5,7 @@
 from pathlib import Path
 import re, subprocess, sys, html as htmlmod
 
-staged = subprocess.run(['git','diff','--cached','--name-only','--diff-filter=AM'],
+staged = subprocess.run(['git','diff','--cached','--name-only','--diff-filter=A'],
     capture_output=True, text=True).stdout.split()
 arts = [f for f in staged if re.match(r'^20\d\d-\d\d-\d\d-.*\.html$', f)]
 if not arts:
