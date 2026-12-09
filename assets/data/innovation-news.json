@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T18:21:47+09:00",
+  "checked_at": "2026-12-09T19:09:02+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,14 +10,14 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
     {
       "title": "조국혁신당 청년위원회 \"한준호, 그만 멈춰야…대통령 국정에 부담\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-09T17:24:58+09:00",
+      "published_at": "2026-12-09T18:42:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261209_0003902516"
     },
     {
