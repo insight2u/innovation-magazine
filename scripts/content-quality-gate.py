@@ -23,14 +23,21 @@ for f in arts:
     # 1) 본문 2,000자 이상
     if len(text) < 2000:
         problems.append(f'본문 {len(text)}자 (<2000)')
-    # 2) 독립 출처 2곳 이상 (외부 도메인 기준)
+    # 2) 독립 출처 2곳 이상 (피클 확정 정의 12/9, 셋톡 #249): 출처 블록의 서로 다른 매체·기관을 1곳으로 카운트(같은 언론사 2건=1곳).
+    #    당사자(정당·정부·기업) 자체 보도자료만 단독 인용이면 독립 출처 불인정; 언론 보도·제3기관 1곳 이상과 함께면 합산.
+    src = raw
+    msec = re.search(r'(출처|key-references|References).{0,12000}?(<footer|</main|</body)', raw, re.S|re.I)
+    if msec: src = msec.group(0)
     domains = set()
-    for m in re.finditer(r'href="https?://([^"/?#]+)', raw):
+    for m in re.finditer(r'href="https?://([^"/?#]+)', src):
         d = m.group(1).lower()
         if 'insight2u' in d or 'github' in d: continue
         domains.add(d.replace('www.',''))
-    if len(domains) < 2:
-        problems.append(f'독립 출처 {len(domains)}곳 (<2)')
+    # 당사자 공식 도메인(정부·국회·정당·기업 IR 등). 이 목록만 단독이면 독립 출처로 인정하지 않음.
+    official = ('.go.kr','assembly.go.kr','korea.kr','whitehouse.gov','.go.jp','.gov')
+    nonofficial = [d for d in domains if not any(d.endswith(o) for o in official)]
+    if len(domains) < 2 or (len(domains) >= 1 and not nonofficial):
+        problems.append(f'독립 출처 부족(매체·제3기관 {len(nonofficial)}곳, 전체 {len(domains)}곳)')
     # 3) 도표/실사/3D 1개 이상
     if not re.search(r'<(figure|table|svg|canvas)\b|<img\b', raw, re.I):
         problems.append('도표/이미지 0개')
