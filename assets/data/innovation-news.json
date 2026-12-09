@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:32:45+09:00",
+  "checked_at": "2026-12-09T13:24:01+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,7 +10,7 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 12,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
