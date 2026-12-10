@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-10",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T08:58:30+09:00",
+  "updated_at": "2026-12-10T11:05:54+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 5,
@@ -763,7 +763,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:45:20+09:00",
+      "modified_at": "2026-12-10T09:25:48+09:00",
       "section": "사람과 기록"
     },
     {
@@ -916,7 +916,7 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-10T08:58:30+09:00",
+  "last_content_modified_at": "2026-12-10T11:05:54+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 83,
