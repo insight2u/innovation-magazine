@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:08:43+09:00",
+  "checked_at": "2026-12-10T22:13:55+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -14,6 +14,12 @@
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 정춘생, 청문회장서 한준호 면전에 \"오늘이라도 스스로 사퇴해야\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-10T21:25:45+09:00",
+      "url": "https://www.newsis.com/view/NISX20261210_0003904507"
+    },
     {
       "title": "조국혁신당, 曺탄핵안 가결에 \"대법원장도 법전 위에 설 수 없다는 것 천명\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-09T16:48:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261209_0003902297"
-    },
-    {
-      "title": "[속보]개혁신당 이기인, '조희대 탄핵 반대 단식' 열흘 만에 중단",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T15:24:42+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003902047"
     }
   ]
 }
