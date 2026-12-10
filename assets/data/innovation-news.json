@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T23:08:50+09:00",
+  "checked_at": "2026-12-10T11:08:52+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,22 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
+    "verified_pages": 11,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 황현선 \"한준호, 사퇴하라…거짓 성 쌓아도 적격인가\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-10T10:38:26+09:00",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903261"
+    },
+    {
+      "title": "조국혁신당 \"오늘 曺탄핵안 의결하자…헌재, 퇴임 전에 판단해달라\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-10T10:24:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903217"
+    },
     {
       "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론",
       "publisher": "뉴시스",
@@ -49,18 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-09T10:33:56+09:00",
       "url": "https://www.newsis.com/view/NISX20261209_0003901557"
-    },
-    {
-      "title": "국민의힘·개혁신당 \"與, '조희대 부당 탄핵' 시도 철회하라\"…공동성명 발표",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T10:32:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003901452"
-    },
-    {
-      "title": "국민의힘-개혁신당 대법원장 탄핵 반대 공동성명",
-      "publisher": "서울신문",
-      "published_at": "2026-12-09T10:17:18+09:00",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261209500047"
     }
   ]
 }
