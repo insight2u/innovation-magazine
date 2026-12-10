@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-10",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T11:05:54+09:00",
+  "updated_at": "2026-12-10T16:30:05+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 5,
@@ -20,7 +20,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 혁신"
     },
     {
@@ -31,7 +31,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -42,7 +42,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -53,7 +53,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -64,7 +64,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -75,7 +75,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "지역과 역사"
     },
     {
@@ -86,7 +86,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "지역과 역사"
     },
     {
@@ -97,7 +97,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 혁신"
     },
     {
@@ -108,7 +108,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -119,7 +119,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 만평"
     },
     {
@@ -130,7 +130,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -141,7 +141,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -152,7 +152,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 혁신"
     },
     {
@@ -163,7 +163,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -174,7 +174,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -185,7 +185,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T02:01:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 혁신"
     },
     {
@@ -197,7 +197,7 @@
       "language": "ko",
       "status": "published",
       "section": "오늘의 만평",
-      "modified_at": "2026-11-30T08:03:00+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-budget-auto-referral-20261130",
@@ -207,7 +207,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T09:38:31+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -218,7 +218,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T09:37:35+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -229,7 +229,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T09:40:12+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -240,7 +240,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T17:32:33+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -251,7 +251,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T17:33:48+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -262,7 +262,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T17:34:40+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "지역과 역사"
     },
     {
@@ -273,7 +273,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -284,7 +284,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T17:36:29+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -295,7 +295,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-30T17:36:29+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -306,7 +306,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T07:32:15+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -317,7 +317,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T07:41:44+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-future-fund-auto-referral-20261201",
@@ -327,7 +327,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T21:45:06+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -338,7 +338,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T21:45:06+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -349,7 +349,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T21:45:06+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -360,7 +360,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T21:45:06+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "송파구"
     },
     {
@@ -371,7 +371,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T21:45:06+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -382,7 +382,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T11:23:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -393,7 +393,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T11:23:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "송파구"
     },
     {
@@ -404,7 +404,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T11:23:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -415,7 +415,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T11:23:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -426,7 +426,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T11:23:10+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -437,7 +437,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T13:23:15+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-budget-passage-abstention-20261203",
@@ -447,7 +447,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T07:47:37+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -458,7 +458,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T07:47:37+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-songpa-december-meeting-report-20261203",
@@ -468,7 +468,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "송파구"
     },
     {
@@ -479,7 +479,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-04T06:23:53+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-martial-law-two-years-impeachment-coalition-20261204",
@@ -489,7 +489,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -500,7 +500,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -511,7 +511,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:38:59+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -522,7 +522,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T10:25:02+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-hanjunho-hearing-calendar-20261205",
@@ -532,7 +532,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -543,7 +543,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -554,7 +554,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -565,7 +565,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -576,7 +576,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -587,7 +587,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -598,7 +598,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -609,7 +609,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -620,7 +620,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -631,7 +631,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T10:25:02+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-gallup-dec-week1-20261206",
@@ -641,7 +641,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:34:47+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-impeachment-timeline-after-9th-20261206",
@@ -651,7 +651,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T12:34:50+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-ai-music-copyright-gap-20261205",
@@ -661,7 +661,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T08:39:48+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-chokuk-dokdo-expedition-1207-preview-20261206",
@@ -671,7 +671,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:28:56+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-leegiin-fast-broad-opposition-proposal-20261206",
@@ -681,7 +681,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:28:56+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-impeachment-speed-debate-two-positions-20261206",
@@ -691,7 +691,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:22:59+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-cartoon-20261207",
@@ -701,7 +701,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T10:22:13+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-policy-seowangjin-ai-surveillance-labor-act-20261207",
@@ -711,7 +711,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T09:20:09+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-today-eight-bills-fact-stance-impact-20261207",
@@ -721,7 +721,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T09:19:15+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-cartoon-20261208",
@@ -731,7 +731,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T07:40:34+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-verify-realmeter-hyukshin-86-three-fold-20261208",
@@ -741,7 +741,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T07:43:24+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -752,7 +752,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T07:40:34+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "국회와 제도"
     },
     {
@@ -763,7 +763,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T09:25:48+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -774,7 +774,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:45:20+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -785,7 +785,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:45:20+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -796,7 +796,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T07:45:05+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "쟁점과 검증"
     },
     {
@@ -807,7 +807,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T13:08:05+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-today-jeju-hail-insurance-gap-20261209",
@@ -817,7 +817,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T07:45:05+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -828,7 +828,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T07:45:05+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -839,7 +839,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T07:45:05+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -850,7 +850,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T07:45:05+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -861,7 +861,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T21:13:01+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "사람과 기록"
     },
     {
@@ -872,7 +872,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T21:13:01+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "오늘의 기사"
     },
     {
@@ -883,7 +883,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T21:13:01+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     },
     {
@@ -894,7 +894,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T07:55:15+09:00"
+      "modified_at": "2026-12-10T16:30:05+09:00"
     },
     {
       "id": "innovation-policy-eu-hybrid-safeguard-20261210",
@@ -904,7 +904,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T08:58:30+09:00",
+      "modified_at": "2026-12-10T16:30:05+09:00",
       "section": "정책을 읽다"
     }
   ],
@@ -916,7 +916,7 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-10T11:05:54+09:00",
+  "last_content_modified_at": "2026-12-10T16:30:05+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 83,
