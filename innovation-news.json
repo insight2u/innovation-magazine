@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T12:08:55+09:00",
+  "checked_at": "2026-12-10T13:08:58+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,21 +10,21 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당, 조 의장 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-10T12:36:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903402"
+    },
     {
       "title": "조국혁신당 황현선 \"한준호, 사퇴하라…거짓 성 쌓아도 적격인가\"",
       "publisher": "뉴시스",
       "published_at": "2026-12-10T11:32:29+09:00",
       "url": "https://www.newsis.com/view/NISX20261210_0003903261"
-    },
-    {
-      "title": "조국혁신당, 조 의장 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-10T11:17:11+09:00",
-      "url": "https://www.newsis.com/view/NISX20261210_0003903402"
     },
     {
       "title": "조국혁신당 \"오늘 曺탄핵안 의결하자…헌재, 퇴임 전에 판단해달라\"",
