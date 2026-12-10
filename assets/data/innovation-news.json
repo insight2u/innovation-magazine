@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T13:08:58+09:00",
+  "checked_at": "2026-12-10T19:08:43+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
+    "verified_pages": 10,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당, 曺탄핵안 가결에 \"대법원장도 법전 위에 설 수 없다는 것 천명\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-10T18:43:18+09:00",
+      "url": "https://www.newsis.com/view/NISX20261210_0003904392"
+    },
     {
       "title": "조국혁신당, 조 의장 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-09T15:24:42+09:00",
       "url": "https://www.newsis.com/view/NISX20261209_0003902047"
-    },
-    {
-      "title": "“헌법 근간 흔들어”… 與 조희대 탄핵 강행에 국민의힘·개혁신당 한 목소리",
-      "publisher": "서울신문",
-      "published_at": "2026-12-09T11:12:31+09:00",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261209500090"
     }
   ]
 }
