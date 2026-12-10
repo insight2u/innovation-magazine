@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-11T08:22:31+09:00",
+  "updated_at": "2026-12-11T08:28:46+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 3,
-    "article_pages_published": 3,
+    "article_topics_published": 4,
+    "article_pages_published": 4,
     "languages": [
       "ko"
     ]
@@ -939,6 +939,16 @@
       "status": "published",
       "modified_at": "2026-12-11T08:22:31+09:00",
       "section": "오늘의 기사"
+    },
+    {
+      "id": "innovation-cartoon-20261211",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261211.html",
+      "published_at": "2026-12-11T07:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-11T08:28:46+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -949,11 +959,11 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-11T08:22:31+09:00",
+  "last_content_modified_at": "2026-12-11T08:28:46+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 86,
-    "article_pages": 86,
+    "article_topics": 87,
+    "article_pages": 87,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
