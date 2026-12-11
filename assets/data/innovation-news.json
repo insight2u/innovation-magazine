@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T16:31:32+09:00",
+  "checked_at": "2026-12-11T17:34:31+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,20 +10,20 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 11,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
     {
       "title": "개혁신당 '조희대 탄핵' 여론조사…61.9% \"잘못한 결정\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-11T16:10:46+09:00",
+      "published_at": "2026-12-11T17:28:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261211_0003905801"
     },
     {
       "title": "혁신당 \"'뉴이재명', 한준호 지키려 '조국 사태' 이용하나\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-11T15:47:50+09:00",
+      "published_at": "2026-12-11T16:46:23+09:00",
       "url": "https://www.newsis.com/view/NISX20261211_0003905623"
     },
     {
