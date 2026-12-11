@@ -13,6 +13,8 @@ ALLOWED={'www.newsis.com','www.seoul.co.kr','www.yna.co.kr','www.ajunews.com','w
 ALLOWED.add('m.dailian.co.kr')
 # 2026-12-07: hani.co.kr article pages are accepted only through verify() (og:title, pub time, party keyword); no feed is read.
 ALLOWED.add('www.hani.co.kr')
+# 2026-12-11: newspim.com article pages are accepted only through verify() (og:title, article:published_time, party keyword); no feed is read.
+ALLOWED.add('www.newspim.com')
 SEED={'https://www.hani.co.kr/arti/politics/politics_general/1290772.html':'한겨레'}
 # Hygiene (2026-12-03): drop externally collected titles that carry instruction-like
 # phrases aimed at an operator or AI assistant. These patterns target commands and

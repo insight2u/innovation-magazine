@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T10:11:48+09:00",
+  "checked_at": "2026-12-11T10:32:07+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,8 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 13,
-    "errors": [
-      "www.newspim.com: ValueError"
-    ]
+    "verified_pages": 9,
+    "errors": []
   },
   "items": [
     {
@@ -35,7 +33,7 @@
       "url": "https://www.newsis.com/view/NISX20261211_0003904905"
     },
     {
-      "title": "조국혁신당, '한준호 낙마' 공식 촉구…\"李정부에 더 부담 주지 말라\"",
+      "title": "조국혁신당, '한준호 낙마' 공식 촉구…\"李정부에 더 부담 주지 말라\"",
       "publisher": "뉴스핌",
       "published_at": "2026-12-11T09:09:00+09:00",
       "url": "https://www.newspim.com/news/view/20261211000185"
