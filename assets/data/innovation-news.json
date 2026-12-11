@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T14:27:43+09:00",
+  "checked_at": "2026-12-11T16:31:32+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,22 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
+    "verified_pages": 11,
     "errors": []
   },
   "items": [
+    {
+      "title": "개혁신당 '조희대 탄핵' 여론조사…61.9% \"잘못한 결정\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T16:10:46+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905801"
+    },
+    {
+      "title": "혁신당 \"'뉴이재명', 한준호 지키려 '조국 사태' 이용하나\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T15:47:50+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905623"
+    },
     {
       "title": "조국혁신당 김준형 \"韓전작권 환수를 왜 일본과 협의하나\"",
       "publisher": "뉴시스",
@@ -49,18 +61,6 @@
       "publisher": "뉴스핌",
       "published_at": "2026-12-11T09:09:00+09:00",
       "url": "https://www.newspim.com/news/view/20261211000185"
-    },
-    {
-      "title": "조국혁신당 \"한준호 후보자 자진 사퇴해야\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-11T08:56:40+09:00",
-      "url": "https://www.newsis.com/view/NISX20261211_0003904785"
-    },
-    {
-      "title": "조국혁신당 정춘생, 청문회장서 한준호 면전에 \"오늘이라도 스스로 사퇴해야\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-10T21:42:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261210_0003904507"
     }
   ]
 }
