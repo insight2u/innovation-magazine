@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T10:32:07+09:00",
+  "checked_at": "2026-12-11T12:08:53+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 9,
+    "verified_pages": 10,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국혁신당 정춘생 \"한준호, 李에 부담 주지 말고 자진사퇴하라\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T12:00:00+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905227"
+    },
     {
       "title": "조국혁신당·진보당 \"한준호, 자진사퇴해야…청문회 반전 없어\"(종합)",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-10T20:10:25+09:00",
       "url": "https://www.newsis.com/view/NISX20261210_0003904392"
-    },
-    {
-      "title": "조국혁신당, 조 의장 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-10T12:36:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261210_0003903402"
     }
   ]
 }
