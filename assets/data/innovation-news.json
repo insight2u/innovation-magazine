@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:33:30+09:00",
+  "checked_at": "2026-12-11T10:11:48+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,30 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
-    "errors": []
+    "verified_pages": 13,
+    "errors": [
+      "www.newspim.com: ValueError"
+    ]
   },
   "items": [
+    {
+      "title": "조국혁신당·진보당 \"한준호, 자진사퇴해야…청문회 반전 없어\"(종합)",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T09:59:59+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003904967"
+    },
+    {
+      "title": "조국 \"배달원 출입 막는 아파트, 도보 할증 물리고 '배달 불가 지역' 지정해야\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T09:42:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003904761"
+    },
+    {
+      "title": "신장식 \"한준호 청문회가 진영대결? 대통령 도와주는 일 아냐\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T09:41:54+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003904905"
+    },
     {
       "title": "조국혁신당, '한준호 낙마' 공식 촉구…\"李정부에 더 부담 주지 말라\"",
       "publisher": "뉴스핌",
@@ -21,52 +41,28 @@
       "url": "https://www.newspim.com/news/view/20261211000185"
     },
     {
+      "title": "조국혁신당 \"한준호 후보자 자진 사퇴해야\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-11T08:56:40+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003904785"
+    },
+    {
       "title": "조국혁신당 정춘생, 청문회장서 한준호 면전에 \"오늘이라도 스스로 사퇴해야\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-10T21:25:45+09:00",
+      "published_at": "2026-12-10T21:42:23+09:00",
       "url": "https://www.newsis.com/view/NISX20261210_0003904507"
     },
     {
       "title": "조국혁신당, 曺탄핵안 가결에 \"대법원장도 법전 위에 설 수 없다는 것 천명\"",
       "publisher": "뉴시스",
-      "published_at": "2026-12-10T18:43:18+09:00",
+      "published_at": "2026-12-10T20:10:25+09:00",
       "url": "https://www.newsis.com/view/NISX20261210_0003904392"
     },
     {
-      "title": "조국혁신당, 조정식 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
+      "title": "조국혁신당, 조 의장 찾아 \"오늘 조희대 탄핵소추안 표결\" 요청",
       "publisher": "뉴시스",
       "published_at": "2026-12-10T12:36:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261210_0003903402"
-    },
-    {
-      "title": "조국혁신당 황현선 \"한준호, 사퇴하라…거짓 성 쌓아도 적격인가\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-10T11:32:29+09:00",
-      "url": "https://www.newsis.com/view/NISX20261210_0003903261"
-    },
-    {
-      "title": "조국혁신당 \"오늘 曺탄핵안 의결하자…헌재, 퇴임 전에 판단해달라\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-10T10:24:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261210_0003903217"
-    },
-    {
-      "title": "한동훈, 김형연 조국혁신당 의원과 11일 KBS에서 조희대 탄핵 찬반 토론",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T22:20:23+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003902743"
-    },
-    {
-      "title": "조국혁신당 청년위원회 \"한준호, 그만 멈춰야…대통령 국정에 부담\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T18:42:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003902516"
-    },
-    {
-      "title": "개혁신당 이기인, '조희대 탄핵 반대 단식' 열흘 만에 중단…\"탄핵안 부결해야\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-09T16:48:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261209_0003902297"
     }
   ]
 }
