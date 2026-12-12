@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T16:09:11+09:00",
+  "checked_at": "2026-12-12T18:09:10+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종합)",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-12T17:24:24+09:00",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906449"
+    },
     {
       "title": "조국 \"조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문\"",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-11T09:59:59+09:00",
       "url": "https://www.newsis.com/view/NISX20261211_0003904967"
-    },
-    {
-      "title": "조국 \"배달원 출입 막는 아파트, 도보 할증 물리고 '배달 불가 지역' 지정해야\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-11T09:42:24+09:00",
-      "url": "https://www.newsis.com/view/NISX20261211_0003904761"
     }
   ]
 }
