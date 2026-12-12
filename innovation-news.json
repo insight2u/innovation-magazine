@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T09:24:44+09:00",
+  "checked_at": "2026-12-12T12:08:53+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 10,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "조국 \"조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문\"",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-12T11:58:23+09:00",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906339"
+    },
     {
       "title": "김형연(조국혁신당)과 한동훈(무소속), 조희대 대법원장 탄핵 공개토론",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-11T09:42:24+09:00",
       "url": "https://www.newsis.com/view/NISX20261211_0003904761"
-    },
-    {
-      "title": "신장식 \"한준호 청문회가 진영대결? 대통령 도와주는 일 아냐\"",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-11T09:41:54+09:00",
-      "url": "https://www.newsis.com/view/NISX20261211_0003904905"
     }
   ]
 }
