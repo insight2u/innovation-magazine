@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T19:08:58+09:00",
+  "checked_at": "2026-12-13T08:10:27+09:00",
   "mode": "publisher-rss-verified",
   "collection_sources": [
     "https://www.newsis.com/RSS/politics.xml",
@@ -10,10 +10,16 @@
       "뉴시스",
       "서울신문"
     ],
-    "verified_pages": 8,
+    "verified_pages": 9,
     "errors": []
   },
   "items": [
+    {
+      "title": "野, 초유의 대법원장 탄핵에 '반탄연대' 성사되나…국힘·개혁신당 연대 주목",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-13T06:00:00+09:00",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905941"
+    },
     {
       "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종합)",
       "publisher": "뉴시스",
@@ -55,12 +61,6 @@
       "publisher": "뉴시스",
       "published_at": "2026-12-11T13:22:23+09:00",
       "url": "https://www.newsis.com/view/NISX20261211_0003905227"
-    },
-    {
-      "title": "조국혁신당·진보당 \"한준호, 자진사퇴해야…청문회 반전 없어\"(종합)",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-11T09:59:59+09:00",
-      "url": "https://www.newsis.com/view/NISX20261211_0003904967"
     }
   ]
 }
