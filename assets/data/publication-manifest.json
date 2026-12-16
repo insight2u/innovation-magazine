@@ -5,8 +5,8 @@
   "updated_at": "2026-12-17T08:35:39+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 6,
-    "article_pages_published": 6,
+    "article_topics_published": 7,
+    "article_pages_published": 7,
     "languages": [
       "ko"
     ]
@@ -1150,8 +1150,8 @@
   "last_content_modified_at": "2026-12-17T08:35:39+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 103,
-    "article_pages": 103,
+    "article_topics": 104,
+    "article_pages": 104,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
