@@ -1,20 +1,140 @@
-(()=>{'use strict';
-const css=document.createElement('style');
-css.textContent='#today-grid{margin-top:6px;grid-column:1/-1;flex:0 0 100%;width:100%;max-width:100%;box-sizing:border-box}#section-today{max-width:100%}#today-lead{padding:14px 0 18px;border-top:3px solid #086b70;border-bottom:1px solid #a8bab3}#today-lead h3{font-size:clamp(22px,5vw,30px);line-height:1.45;margin:6px 0}#today-lead .lead-tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#086b70;padding:2px 8px;border-radius:4px}#today-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}#today-cols .innovation-current-card{padding:16px 0;min-width:0}#today-cols .innovation-current-card h3{font-size:19px;line-height:1.5}#today-cols .innovation-current-card p:not(.timeline-note){font-size:14px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}@media(max-width:700px){#today-cols{grid-template-columns:1fr}}#today-lead p:not(.timeline-note){font-size:15px;line-height:1.7}';
-document.head.append(css);
-function build(){const sec=document.getElementById('section-today');if(!sec||document.getElementById('today-grid'))return;
-const all=[...document.querySelectorAll('.innovation-section .innovation-current-card')];
-const seen=new Set(),cards=[];
-for(const c of all){const a=c.querySelector('h3 a');if(!a)continue;const h=a.getAttribute('href');if(seen.has(h))continue;seen.add(h);const m=(c.querySelector('.timeline-note')||{}).textContent||'';const d=(m.match(/(\d{4})\.(\d{2})\.(\d{2})/)||[]).slice(1).join('');cards.push({c:c.cloneNode(true),d});}
-if(!cards.length)return;
-cards.sort((x,y)=>y.d.localeCompare(x.d));
-const grid=document.createElement('div');grid.id='today-grid';
-const lead=document.createElement('div');lead.id='today-lead';const tag=document.createElement('span');tag.className='lead-tag';tag.textContent='대표 기사';const lc=cards[0].c;lc.style.cssText='padding:0;border:0';lead.append(tag,lc);
-const cols=document.createElement('div');cols.id='today-cols';for(const x of cards.slice(1,25))cols.append(x.c);
-grid.append(lead,cols);
-sec.querySelectorAll(':scope>.innovation-current-card').forEach(e=>e.remove());
-const arch=sec.querySelector(':scope>.section-archive-link');arch?sec.insertBefore(grid,arch):sec.append(grid);}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+(() => {
+  'use strict';
+  const desks = [
+    ['today', '오늘의 혁신', ['오늘의 기사', '오늘의 혁신']],
+    ['policy', '정책을 읽다', ['정책을 읽다']],
+    ['assembly', '국회와 제도', ['국회와 제도']],
+    ['verify', '쟁점과 검증', ['쟁점과 검증']],
+    ['people', '사람과 기록', ['사람과 기록']],
+    ['history', '지역과 역사', ['지역과 역사']],
+    ['songpa', '송파구', ['송파구']],
+  ];
+  const deskByLabel = new Map(desks.flatMap(([id, , labels]) => labels.map(label => [label, id])));
+  const dayFormat = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+  });
+  const koreanDay = value => Object.fromEntries(dayFormat.formatToParts(value).map(p => [p.type, p.value]));
+  function dayKey(value) {
+    const {year, month, day} = koreanDay(value);
+    return `${year}-${month}-${day}`;
+  }
+  const root = new URL('./', location.href);
+  function articleKey(value) {
+    try {
+      const url = new URL(value, root);
+      if (url.origin !== root.origin || !url.pathname.startsWith(root.pathname) || url.search || url.hash) return null;
+      const name = url.pathname.slice(root.pathname.length);
+      return /^innovation-(?!cartoon-)[a-z0-9-]+\.html$/.test(name) ? name : null;
+    } catch (_) { return null; }
+  }
+  function score(card) {
+    const value = card.getAttribute('data-today-importance') || '';
+    return /^[1-9]\d?$|^100$/.test(value) ? Number(value) : null;
+  }
+  function snapshot(now) {
+    const date = dayKey(now), cards = new Map(), dayLabel = date.replaceAll('-', '.');
+    for (const [id] of desks) {
+      for (const card of document.querySelectorAll(`#section-${id} > article.innovation-current-card`)) {
+        const key = articleKey(card.querySelector('h3 a')?.getAttribute('href'));
+        if (key && card.querySelector('.timeline-note')?.textContent.trim().startsWith(`${dayLabel} ·`)) {
+          const prior = cards.get(key);
+          // Keep both possible locations; the public ledger resolves which section owns the URL.
+          if (prior) prior.set(id, card); else cards.set(key, new Map([[id, card]]));
+        }
+      }
+    }
+    return {date, cards};
+  }
+  function pick(items, now) {
+    const {date, cards} = snapshot(now), selected = new Map(), seen = new Set();
+    for (const item of items) {
+      if (!item || item.status !== 'published' || item.channel !== 'web' || item.language !== 'ko' || item.date !== date) continue;
+      if (typeof item.published_at !== 'string' || !/T.*(?:Z|[+-]\d\d:\d\d)$/.test(item.published_at)) continue;
+      const when = Date.parse(item.published_at);
+      if (!Number.isFinite(when) || when > now || dayKey(when) !== date) continue;
+      const id = deskByLabel.get(item.section), key = articleKey(item.url);
+      const card = key && id && cards.get(key)?.get(id);
+      if (!card || seen.has(key)) continue;
+      seen.add(key);
+      const p = {key, card, when, importance: score(card)};
+      const choices = selected.get(id) || [];
+      choices.push(p);
+      selected.set(id, choices);
+    }
+    const winners = new Map();
+    for (const [id, choices] of selected) {
+      // The first verified article stays first if the editor has not compared every contender.
+      const compared = choices.every(p => p.importance !== null);
+      choices.sort((a, b) => (compared ? b.importance - a.importance : 0) || a.when - b.when || a.key.localeCompare(b.key));
+      winners.set(id, choices[0]);
+    }
+    return winners;
+  }
+  let latest, request = 0;
+  async function render() {
+    const grid = document.getElementById('today-picks');
+    const label = document.getElementById('today-picks-status');
+    if (!grid || !label) return;
+    const now = Date.now(), date = dayKey(now), attempt = ++request;
+    if (latest && latest.date !== date) grid.replaceChildren();
+    let items;
+    try {
+      const response = await fetch(new URL('assets/data/publication-manifest.json', root), {cache: 'no-store'});
+      if (!response.ok) throw new Error('Publication ledger unavailable');
+      ({items} = await response.json());
+      if (!Array.isArray(items)) throw new Error('Invalid publication ledger');
+    } catch (_) {
+      if (attempt !== request) return;
+      label.textContent = latest?.date === date
+        ? `${date.replaceAll('-', '.')} · 마지막으로 공개 확인된 섹션별 대표 기사`
+        : `${date.replaceAll('-', '.')} · 오늘의 대표 기사를 확인하지 못했습니다. 각 섹션에서 전체 기사를 볼 수 있습니다.`;
+      return;
+    }
+    if (attempt !== request) return;
+    // A response that straddled midnight must not restore the previous date.
+    if (dayKey(Date.now()) !== date) return render();
+    const winners = pick(items, now), fragment = document.createDocumentFragment();
+    for (const [id, sectionLabel] of desks) {
+      const winner = winners.get(id);
+      if (!winner) continue;
+      const card = winner.card.cloneNode(true);
+      card.removeAttribute('id');
+      card.removeAttribute('data-today-importance');
+      card.removeAttribute('hidden');
+      const dateNote = card.querySelector('.timeline-note');
+      dateNote.textContent = id === 'songpa' ? `${sectionLabel} · 별도 지역 섹션` : sectionLabel;
+      const headline = card.querySelector('h3 a');
+      const summary = [...card.querySelectorAll(':scope > p')].find(p => p !== dateNote);
+      if (summary && headline && !card.querySelector('.read-more')) {
+        const row = document.createElement('div');
+        row.className = 'today-card-summary';
+        const more = document.createElement('a');
+        more.className = 'read-more';
+        more.href = headline.href;
+        more.textContent = '전문 읽기';
+        more.setAttribute('aria-label', `${headline.textContent.trim()} 전문 읽기`);
+        summary.replaceWith(row);
+        row.append(summary, more);
+      }
+      card.dataset.todayDesk = id;
+      fragment.append(card);
+    }
+    grid.replaceChildren(fragment);
+    const count = winners.size;
+    label.textContent = `${date.replaceAll('-', '.')} · ${count ? `공개된 섹션별 대표 기사 ${count}편` : '아직 공개가 확인된 오늘의 대표 기사가 없습니다.'}`;
+    latest = {date};
+  }
+  function start() {
+    render();
+    // Refresh on return to a tab and at the next KST midnight, not by frequent polling.
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
+    const plan = () => {
+      const midnight = new Date(`${dayKey(Date.now())}T00:00:00+09:00`).getTime() + 86400000;
+      setTimeout(() => { render(); plan(); }, Math.max(250, midnight - Date.now() + 100));
+    };
+    plan();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 
 (()=>{const st=document.createElement('style');st.textContent='#innovation-mail-form{align-items:center;flex-wrap:nowrap!important;gap:6px!important}#innovation-mail-form input[type=email]{flex:1 1 90px!important;min-width:90px!important}#innovation-mail-form button{flex:0 0 auto}#innovation-mail-form details{display:inline-block;flex:0 1 auto;margin:0;font-size:12px}#innovation-mail-form details>summary{cursor:pointer;white-space:nowrap;padding:5px 7px;font-size:11px;border:1px solid #b9c8c2;border-radius:999px;background:#fffdf8;list-style:none}#innovation-mail-form details[open]{position:static}#innovation-mail-form details[open]>summary{display:inline-block}.sidebar-sections{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sidebar-sections>h2{flex:0 0 100%;margin:0 0 4px}.sidebar-sections>a{display:inline-flex;max-width:100%;box-sizing:border-box;padding:7px 12px;border:1px solid #d2dcd6;border-radius:999px;background:#fffdf8;text-decoration:none;font-size:13px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}';document.head.append(st);
