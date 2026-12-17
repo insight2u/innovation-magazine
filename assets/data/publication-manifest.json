@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T18:46:56+09:00",
+  "updated_at": "2026-12-18T05:36:23+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1137,6 +1137,90 @@
       "modified_at": "2026-12-17T08:35:39+09:00",
       "section": "송파구",
       "edition": "local_catchup"
+    },
+    {
+      "id": "innovation-today-jeonbuk-university-selection-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-today-jeonbuk-university-selection-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "오늘의 기사",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-policy-migrant-workplace-change-rules-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-policy-migrant-workplace-change-rules-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "정책을 읽다",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-assembly-former-public-sites-lh-exception-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-former-public-sites-lh-exception-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "국회와 제도",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-verify-youth-employment-denominators-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-verify-youth-employment-denominators-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "쟁점과 검증",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-people-kim-sunmin-chatbot-safety-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-people-kim-sunmin-chatbot-safety-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "사람과 기록",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-history-incheon-may3-investigation-records-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-history-incheon-may3-investigation-records-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "지역과 역사",
+      "edition": "daily"
+    },
+    {
+      "id": "innovation-songpa-macheon4-start-vs-supply-20261218",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-macheon4-start-vs-supply-20261218.html",
+      "published_at": "2026-12-18T05:36:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T05:36:23+09:00",
+      "section": "송파구",
+      "edition": "local"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -1147,11 +1231,11 @@
     "status": "published"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-17T18:46:56+09:00",
+  "last_content_modified_at": "2026-12-18T05:36:23+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 104,
-    "article_pages": 104,
+    "article_topics": 111,
+    "article_pages": 111,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
