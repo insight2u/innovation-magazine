@@ -1,19 +1,22 @@
 {
-  "checked_at": "2026-12-13T08:10:27+09:00",
-  "mode": "publisher-rss-verified",
+  "checked_at": "2026-12-19T01:41:24+09:00",
+  "mode": "editor-verified-recent-report",
   "collection_sources": [
+    "https://www.news1.kr/politics/assembly/6391590",
     "https://www.newsis.com/RSS/politics.xml",
     "https://www.seoul.co.kr/xml/rss/rss_politics.xml"
   ],
   "collection_status": {
-    "feeds_ok": [
-      "뉴시스",
-      "서울신문"
-    ],
-    "verified_pages": 9,
-    "errors": []
+    "new_sources_manually_verified": 1,
+    "note": "12/18 뉴스1 원문; 기존 링크 기록은 보존."
   },
   "items": [
+    {
+      "title": "조국혁신당, 새 강령·당명 의견수렴 플랫폼 개설",
+      "publisher": "뉴스1",
+      "published_at": "2026-12-18T14:31:00+09:00",
+      "url": "https://www.news1.kr/politics/assembly/6391590"
+    },
     {
       "title": "野, 초유의 대법원장 탄핵에 '반탄연대' 성사되나…국힘·개혁신당 연대 주목",
       "publisher": "뉴시스",
