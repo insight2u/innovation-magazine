@@ -70,6 +70,51 @@
     }
     return winners;
   }
+
+  // The editor named the December 19 lead for the seven articles already in that issue.
+  // Any subsequently published article is selected by its observed public time instead.
+  const leadAtHandoff = "innovation-today-the-more-platform-ulsan-townhall-20261219.html";
+  const issueAtHandoff = new Set(["innovation-today-the-more-platform-ulsan-townhall-20261219.html", "innovation-policy-tomato-compensation-evidence-20261219.html", "innovation-assembly-delivery-access-three-bills-20261219.html", "innovation-verify-jeonju-market-recovery-vs-modernization-20261219.html", "innovation-people-shin-jangsik-honam-promises-20261219.html", "innovation-history-iksan-won-buddhism-register-20261219.html", "innovation-songpa-gardenfive-ice-sled-guide-20261219.html"]);
+  function chooseLead(items, now) {
+    const rows = [];
+    for (const item of items) {
+      if (!item || item.status !== 'published' || item.channel !== 'web' || item.language !== 'ko' || !deskByLabel.has(item.section)) continue;
+      const key = articleKey(item.url);
+      if (!key || typeof item.published_at !== 'string' || !/T.*(?:Z|[+-]\d\d:\d\d)$/.test(item.published_at)) continue;
+      const when = Date.parse(item.published_at);
+      if (!Number.isFinite(when) || when > now || !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || item.date > dayKey(now)) continue;
+      rows.push({key, when, date:item.date, section:item.section});
+    }
+    rows.sort((a,b) => b.when-a.when || b.date.localeCompare(a.date) || a.key.localeCompare(b.key));
+    const newest = rows[0];
+    if (!newest || !issueAtHandoff.has(newest.key)) return newest;
+    return rows.find(row => row.key === leadAtHandoff) || newest;
+  }
+  async function updateEditorialLead(items, now, attempt) {
+    const slot = document.getElementById('innovation-lead'), pick = chooseLead(items, now);
+    if (!slot || !pick || slot.dataset.leadKey === pick.key) return;
+    const matching = [...document.querySelectorAll('article.innovation-current-card')].find(card => articleKey(card.querySelector('h3 a')?.getAttribute('href')) === pick.key);
+    let title = matching?.querySelector('h3 a')?.textContent.trim();
+    let summary = matching?.querySelector('p:not(.timeline-note)')?.textContent.trim();
+    if (!title) {
+      try {
+        const url = new URL(pick.key, root), response = await fetch(url, {cache:'no-store', redirect:'error'});
+        if (!response.ok) return;
+        const article = new DOMParser().parseFromString(await response.text(), 'text/html');
+        if (article.querySelector('link[rel="canonical"]')?.getAttribute('href') !== url.href) return;
+        title = article.querySelector('main h1')?.textContent.trim();
+        summary = article.querySelector('meta[name="description"]')?.content.trim();
+      } catch (_) { return; }
+    }
+    if (!title || attempt !== request) return;
+    const headline = slot.querySelector('h2 a'), more = slot.querySelector('.lead-more'), teaser = slot.querySelector('#innovation-lead-summary');
+    headline.textContent = title;
+    headline.href = more.href = pick.key;
+    teaser.textContent = summary || '';
+    teaser.hidden = !summary;
+    slot.querySelector('#innovation-lead-date').textContent = `${pick.date.replaceAll('-', '.')} · ${pick.section}`;
+    slot.dataset.leadKey = pick.key;
+  }
   let latest, request = 0;
   async function render() {
     const grid = document.getElementById('today-picks');
@@ -93,6 +138,7 @@
     if (attempt !== request) return;
     // A response that straddled midnight must not restore the previous date.
     if (dayKey(Date.now()) !== date) return render();
+    void updateEditorialLead(items, now, attempt);
     const winners = pick(items, now), fragment = document.createDocumentFragment();
     for (const [id, sectionLabel] of desks) {
       const winner = winners.get(id);
