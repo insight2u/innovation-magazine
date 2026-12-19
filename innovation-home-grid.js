@@ -113,6 +113,8 @@
     teaser.textContent = summary || '';
     teaser.hidden = !summary;
     slot.querySelector('#innovation-lead-date').textContent = `${pick.date.replaceAll('-', '.')} · ${pick.section}`;
+    const headerSection = document.getElementById('innovation-lead-section');
+    if (headerSection) headerSection.textContent = pick.section;
     slot.dataset.leadKey = pick.key;
   }
   let latest, request = 0;
