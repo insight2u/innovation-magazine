@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T22:47:53+09:00",
+  "updated_at": "2026-12-21T02:50:23+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1490,6 +1490,83 @@
       "published_at": "2026-12-20T22:47:53+09:00",
       "verified_at": "2026-12-20T22:47:53+09:00",
       "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261220.html"
+    },
+    {
+      "id": "innovation-today-judicial-reform-livelihood-execution-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-today-judicial-reform-livelihood-execution-20261221.html",
+      "section": "오늘의 기사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-policy-refrigerant-replacement-grant-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-policy-refrigerant-replacement-grant-20261221.html",
+      "section": "정책을 읽다",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-assembly-filibuster-sunset-votes-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-filibuster-sunset-votes-20261221.html",
+      "section": "국회와 제도",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-verify-land-permit-tenants-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-verify-land-permit-tenants-20261221.html",
+      "section": "쟁점과 검증",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-people-k-bonus-kim-cho-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-people-k-bonus-kim-cho-20261221.html",
+      "section": "사람과 기록",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-songpa-winter-class-eligibility-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-winter-class-eligibility-20261221.html",
+      "section": "송파구",
+      "language": "ko",
+      "channel": "web",
+      "edition": "local",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
+    },
+    {
+      "id": "innovation-history-dongji-ochondaek-red-bean-20261221",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-history-dongji-ochondaek-red-bean-20261221.html",
+      "section": "지역과 역사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-21T02:50:23+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -1505,11 +1582,11 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-20T22:47:05+09:00",
+  "last_content_modified_at": "2026-12-21T02:50:23+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 127,
-    "article_pages": 128,
+    "article_topics": 134,
+    "article_pages": 135,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
