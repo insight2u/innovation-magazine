@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T02:50:23+09:00",
+  "updated_at": "2026-12-21T02:51:40+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1500,7 +1500,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-today-judicial-reform-livelihood-execution-20261221.html"
     },
     {
       "id": "innovation-policy-refrigerant-replacement-grant-20261221",
@@ -1511,7 +1514,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-policy-refrigerant-replacement-grant-20261221.html"
     },
     {
       "id": "innovation-assembly-filibuster-sunset-votes-20261221",
@@ -1522,7 +1528,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-filibuster-sunset-votes-20261221.html"
     },
     {
       "id": "innovation-verify-land-permit-tenants-20261221",
@@ -1533,7 +1542,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-verify-land-permit-tenants-20261221.html"
     },
     {
       "id": "innovation-people-k-bonus-kim-cho-20261221",
@@ -1544,7 +1556,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-people-k-bonus-kim-cho-20261221.html"
     },
     {
       "id": "innovation-songpa-winter-class-eligibility-20261221",
@@ -1555,7 +1570,10 @@
       "channel": "web",
       "edition": "local",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-winter-class-eligibility-20261221.html"
     },
     {
       "id": "innovation-history-dongji-ochondaek-red-bean-20261221",
@@ -1566,7 +1584,10 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-21T02:50:23+09:00"
+      "modified_at": "2026-12-21T02:50:23+09:00",
+      "published_at": "2026-12-21T02:51:40+09:00",
+      "verified_at": "2026-12-21T02:51:40+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-history-dongji-ochondaek-red-bean-20261221.html"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
