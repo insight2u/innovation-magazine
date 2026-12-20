@@ -14,6 +14,17 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'songpa_notice_revision' in scope:
+ from hashlib import sha256
+ assert set(scope)=={'base','songpa_notice_revision'}; q=scope['songpa_notice_revision']; stamp=q['edited_at']; assert datetime.fromisoformat(stamp).tzinfo is not None
+ f='innovation-songpa-winter-class-eligibility-20261221.html'; u='https://insight2u.github.io/innovation-magazine/'+f; ledger='assets/data/publication-manifest.json'; idx='innovation-search-index.json'
+ paths={f,ledger,idx,'index.html','section-songpa.html','innovation-magazine.js','scripts/scoped-publication-ledger.py'}; assert set(q['sha'])==paths and set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())==paths; assert all(sha256(Path(p).read_bytes()).hexdigest()==q['sha'][p] for p in paths)
+ old=lambda p:subprocess.check_output(['git','show',rev+':'+p]); before=json.loads(old(ledger)); r=next(r for r in before['items'] if r['url']==u); assert r['published_at']==r['verified_at']=='2026-12-21T02:51:40+09:00' and r['evidence_url']==u; r['modified_at']=before['updated_at']=before['last_content_modified_at']=stamp; assert before==json.loads(Path(ledger).read_text())
+ def others(a):return [r for r in json.loads(a) if r['url']!=f]
+ assert others(old(idx))==others(Path(idx).read_text()); d=BeautifulSoup(Path(f).read_bytes(),'html.parser'); assert '23일 접수 예정' in d.h1.get_text() and d.select_one('link[rel=canonical]')['href']==u and d.select_one('meta[property="article:modified_time"]')['content']==stamp
+ for k in ('og:title','twitter:title'):
+  meta=d.select_one('meta[property="'+k+'"],meta[name="'+k+'"]');assert meta['content']==d.h1.get_text()
+ print('PASS Innovation single Songpa wording revision, original first-public times, unrelated rows and counts unchanged');sys.exit(0)
 if 'innovation_regular_issue' in scope:
  assert set(scope)=={'base','innovation_regular_issue'}
  q=scope['innovation_regular_issue']; assert set(q)=={'phase','day','items'} and q['phase'] in ('stage','verify');stage=q['phase']=='stage'; day=q['day'];datetime.fromisoformat(day); plan=q['items']; assert len(plan)==7
