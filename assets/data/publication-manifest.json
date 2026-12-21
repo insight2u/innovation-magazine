@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T23:40:30+09:00",
+  "updated_at": "2026-12-22T05:12:15+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
-    "article_topics_published": 16,
-    "article_pages_published": 16,
+    "article_topics_published": 7,
+    "article_pages_published": 7,
     "languages": [
       "ko"
     ]
@@ -1723,6 +1723,83 @@
       "published_at": "2026-12-21T23:40:30+09:00",
       "verified_at": "2026-12-21T23:40:30+09:00",
       "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-verify-truck-rest-and-dispatch-records-20261221.html"
+    },
+    {
+      "id": "innovation-today-judges-council-votes-and-party-response-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-today-judges-council-votes-and-party-response-20261222.html",
+      "section": "오늘의 기사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-policy-daejeon-finance-housing-referral-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-policy-daejeon-finance-housing-referral-20261222.html",
+      "section": "정책을 읽다",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-assembly-corporate-restructuring-sunset-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-corporate-restructuring-sunset-20261222.html",
+      "section": "국회와 제도",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-verify-customs-total-versus-working-day-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-verify-customs-total-versus-working-day-20261222.html",
+      "section": "쟁점과 검증",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-people-shin-jeonbuk-financial-hub-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-people-shin-jeonbuk-financial-hub-20261222.html",
+      "section": "사람과 기록",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-history-baekje-iksan-cap-naju-shoes-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-history-baekje-iksan-cap-naju-shoes-20261222.html",
+      "section": "지역과 역사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
+    },
+    {
+      "id": "innovation-songpa-winter-mosquito-monitoring-20261222",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-winter-mosquito-monitoring-20261222.html",
+      "section": "송파구",
+      "language": "ko",
+      "channel": "web",
+      "edition": "local",
+      "status": "published",
+      "modified_at": "2026-12-22T05:12:15+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -1738,11 +1815,11 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-21T23:39:03+09:00",
+  "last_content_modified_at": "2026-12-22T05:12:15+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 143,
-    "article_pages": 144,
+    "article_topics": 150,
+    "article_pages": 151,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
