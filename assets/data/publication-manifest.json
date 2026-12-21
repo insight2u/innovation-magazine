@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-22",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-22T05:17:49+09:00",
+  "updated_at": "2026-12-22T07:19:00+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1836,6 +1836,18 @@
       "published_at": "2026-12-22T05:17:49+09:00",
       "verified_at": "2026-12-22T05:17:49+09:00",
       "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-policy-wrtn-crack-zeta-teen-safety-20261222.html"
+    },
+    {
+      "id": "innovation-cartoon-20261222",
+      "date": "2026-12-22",
+      "production_date": "2026-12-22",
+      "edition": "cartoon_post_cutoff",
+      "section": "만평",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261222.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-22T07:19:00+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -1851,11 +1863,11 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-22T05:16:06+09:00",
+  "last_content_modified_at": "2026-12-22T07:19:00+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 151,
-    "article_pages": 152,
+    "article_pages": 153,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
