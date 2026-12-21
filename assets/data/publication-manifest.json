@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T11:40:21+09:00",
+  "updated_at": "2026-12-21T12:27:46+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 8,
@@ -1596,7 +1596,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-21T11:39:27+09:00",
+      "modified_at": "2026-12-21T12:27:46+09:00",
       "section": "정책을 읽다",
       "edition": "extra",
       "publish_bucket": "editorial_extra",
@@ -1618,7 +1618,7 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-21T11:39:27+09:00",
+  "last_content_modified_at": "2026-12-21T12:27:46+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 135,
