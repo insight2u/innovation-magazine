@@ -78,7 +78,9 @@
   function chooseLead(items, now) {
     const rows = [];
     for (const item of items) {
-      if (!item || item.status !== 'published' || item.channel !== 'web' || item.language !== 'ko' || !deskByLabel.has(item.section)) continue;
+      if (!item || item.channel !== 'web' || item.language !== 'ko' || !deskByLabel.has(item.section)) continue;
+      // Verified extras compete for latest lead, but never for regular desk picks.
+      if (item.status !== 'published' && !(item.status === 'published_verified' && item.edition === 'extra' && item.published_at === item.verified_at && item.evidence_url === item.url)) continue;
       const key = articleKey(item.url);
       if (!key || typeof item.published_at !== 'string' || !/T.*(?:Z|[+-]\d\d:\d\d)$/.test(item.published_at)) continue;
       const when = Date.parse(item.published_at);
