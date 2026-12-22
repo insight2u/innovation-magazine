@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T06:39:47+09:00",
+  "updated_at": "2026-12-23T07:43:57+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1948,7 +1948,7 @@
       "channel": "web",
       "edition": "daily",
       "status": "published",
-      "modified_at": "2026-12-23T06:38:40+09:00",
+      "modified_at": "2026-12-23T07:43:57+09:00",
       "published_at": "2026-12-23T06:39:47+09:00",
       "verified_at": "2026-12-23T06:39:47+09:00",
       "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-today-economic-outlook-39-domestic-demand-20261223.html"
@@ -1967,7 +1967,7 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-23T06:38:40+09:00",
+  "last_content_modified_at": "2026-12-23T07:43:57+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
     "article_topics": 158,
@@ -1987,6 +1987,15 @@
       "kind": "approved_cartoon_motion_revision",
       "article_id": "innovation-cartoon-20261219",
       "new_articles_from_revision": 0
+    },
+    {
+      "modified_at": "2026-12-23T07:43:57+09:00",
+      "kind": "source_caption_page_range_correction",
+      "article_id": "innovation-today-economic-outlook-39-domestic-demand-20261223",
+      "new_articles_from_revision": 0,
+      "notes": "공식 PDF 인쇄 쪽수 출처 캡션을 12쪽·42쪽에서 12쪽·46~48쪽으로 정정. 본문 수치와 최초 공개 시각은 변경 없음.",
+      "prior_sha256": "10700694f9db96e608d7c1ae9d443c77b06da5249f95d96eea013b979a6a06eb",
+      "revised_sha256": "5ab7700eb12a2fc5b5865789a5556662a7c7158b2d7e9dfe3566a126cb5dc726"
     }
   ]
 }
