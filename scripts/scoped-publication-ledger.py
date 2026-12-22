@@ -45,6 +45,29 @@ if 'innovation_regular_issue' in scope:
  k=7 if stage else 0;assert new['indexed_totals']==dict(old['indexed_totals'],article_topics=old['indexed_totals']['article_topics']+k,article_pages=old['indexed_totals']['article_pages']+k); assert new['last_content_modified_at']==(max(dates) if stage else old['last_content_modified_at']) and new['updated_at']==max(dates)
  print('PASS Innovation regular batch',q['phase'],'6 standing + one local; all unrelated rows preserved')
  sys.exit(0)
+if 'innovation_regular_issue_final' in scope:
+ # Final-state check for a same-day issue published piece by piece: six standing desks plus one Songpa article.
+ assert set(scope)=={'base','innovation_regular_issue_final'}
+ q=scope['innovation_regular_issue_final']; assert set(q)=={'day','items'}; day=q['day']; datetime.fromisoformat(day); plan=q['items']; assert len(plan)==7
+ P='assets/data/publication-manifest.json'; old=json.loads(subprocess.check_output(['git','show',rev+':'+P])); new=json.loads(Path(P).read_text()); assert set(old)==set(new) and old['date']<day and new['date']==day
+ assert all(old[k]==new[k] for k in set(old)-{'items','date','updated_at','last_content_modified_at','targets','indexed_totals'})
+ desks={'today':'오늘의 기사','policy':'정책을 읽다','assembly':'국회와 제도','verify':'쟁점과 검증','people':'사람과 기록','history':'지역과 역사','songpa':'송파구'}; assert {x['desk_id']:x['section'] for x in plan}==desks
+ urls={x['canonical'] for x in plan}; assert len(urls)==7 and new['items'][:len(old['items'])]==old['items'] and len(new['items'])==len(old['items'])+7 and {r['url'] for r in new['items'][len(old['items']):]}==urls
+ from hashlib import sha256
+ import re
+ times=[]
+ for x in plan:
+  f=x['slug'];u=x['canonical'];assert re.fullmatch(r'innovation-(?!cartoon-)[a-z0-9-]+-'+day.replace('-','')+r'\.html',f) and u=='https://insight2u.github.io/innovation-magazine/'+f
+  html=Path(f).read_bytes(); d=BeautifulSoup(html,'html.parser'); assert d.select_one('link[rel=canonical]')['href']==u and d.select_one('main table')
+  r=next(z for z in new['items'] if z['url']==u); assert r['id']==f.removesuffix('.html') and r['date']==day and r['section']==x['section'] and (r['status'],r['language'],r['channel'],r['edition'])==('published','ko','web','local' if x['desk_id']=='songpa' else 'daily')
+  h=sha256(html).hexdigest(); assert h==x['sha256'] and (r.get('published_sha256',h)==h)
+  if h!=r.get('source_sha256',h): assert r.get('adjustment_note')
+  t=datetime.fromisoformat(r['published_at']); assert t.tzinfo is not None and str(t.date())==day and r['verified_at']==r['published_at'] and r['evidence_url']==u; times.append(r['published_at'])
+ assert new['targets']==dict(old['targets'],article_topics_published=7,article_pages_published=7)
+ assert new['indexed_totals']=={k:(v+7 if k in ('article_topics','article_pages') else v) for k,v in old['indexed_totals'].items()}
+ assert new['updated_at']==max(times)
+ print('PASS Innovation same-day issue final state: 6 standing + 1 Songpa, every row first-read verified, prior rows unchanged')
+ sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];
