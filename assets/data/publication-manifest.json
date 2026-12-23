@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T10:56:05+09:00",
+  "updated_at": "2026-12-24T05:04:06+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 7,
@@ -1973,6 +1973,83 @@
       "correction_verified_at": "2026-12-23T10:55:57+09:00",
       "correction_commit": "e1e8f61739d596801a6e1cf2d408cb8a62a60753",
       "body_nonspace_characters": 2104
+    },
+    {
+      "id": "innovation-history-hungnam-evacuation-dec24-meredith-victory-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-history-hungnam-evacuation-dec24-meredith-victory-20261224.html",
+      "section": "지역과 역사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-people-civilian-unification-awards-49-people-five-groups-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-people-civilian-unification-awards-49-people-five-groups-20261224.html",
+      "section": "사람과 기록",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-policy-gugak-harassment-discipline-reporting-plan-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-policy-gugak-harassment-discipline-reporting-plan-20261224.html",
+      "section": "정책을 읽다",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-songpa-gyeongdang-park-restroom-heritage-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-gyeongdang-park-restroom-heritage-20261224.html",
+      "section": "송파구",
+      "language": "ko",
+      "channel": "web",
+      "edition": "local",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-today-public-institutions-relocation-174-phased-start-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-today-public-institutions-relocation-174-phased-start-20261224.html",
+      "section": "오늘의 기사",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-verify-births-october-year-to-date-natural-change-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-verify-births-october-year-to-date-natural-change-20261224.html",
+      "section": "쟁점과 검증",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
+    },
+    {
+      "id": "innovation-assembly-first-judicial-constitutional-complaint-rulings-20261224",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-assembly-first-judicial-constitutional-complaint-rulings-20261224.html",
+      "section": "국회와 제도",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-24T05:04:06+09:00"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
@@ -1988,11 +2065,11 @@
     "modified_at": "2026-12-19T09:34:59+09:00"
   },
   "related_video_articles": 3,
-  "last_content_modified_at": "2026-12-23T10:55:09+09:00",
+  "last_content_modified_at": "2026-12-24T05:04:06+09:00",
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 159,
-    "article_pages": 161,
+    "article_topics": 166,
+    "article_pages": 168,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
