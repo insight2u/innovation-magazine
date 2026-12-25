@@ -14,6 +14,101 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'innovation_live_reconcile_dec25_26' in scope:
+ from hashlib import sha256
+ from pathlib import Path
+ from collections import Counter
+ import re
+ mode='innovation_live_reconcile_dec25_26'; q=scope[mode]; assert set(scope)=={'base',mode}; assert set(q)=={'articles','updated_at','paths'}
+ assert rev=='bb7471e289bfbe70734ade4d66f3a851c173fe94'
+ digest=lambda b:sha256(b).hexdigest(); blob=lambda r,p:subprocess.check_output(['git','show',r+':'+p]); changes=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+ sections={'today':'오늘의 기사','policy':'정책을 읽다','assembly':'국회와 제도','verify':'쟁점과 검증','people':'사람과 기록','history':'지역과 역사','songpa':'송파구'}
+ articles=q['articles']; files=set(articles); repo='https://insight2u.github.io/innovation-magazine/'; ledger='assets/data/publication-manifest.json'; idx='innovation-search-index.json'
+ list_at_base=subprocess.check_output(['git','ls-tree','--name-only',rev],text=True).splitlines()
+ assert len(files)==9 and files=={f for f in list_at_base if re.fullmatch(r'innovation-(?!cartoon-)[a-z0-9-]+-2026122[56]\.html',f)}
+ article_css_paths={f for f,v in articles.items() if v['css_only']}; assert len(article_css_paths)==8
+ expected_paths={ledger,idx,'index.html','innovation-home-grid.js','innovation-magazine.js','scripts/scoped-publication-ledger.py'}|{f'section-{d}.html' for d in sections}|article_css_paths
+ assert changes==expected_paths and set(q['paths'])==expected_paths, changes^expected_paths
+ assert all(digest(Path(p).read_bytes())==q['paths'][p] for p in expected_paths)
+ for p in ('scripts/publish-checked.sh','scripts/publication-title-gate.py','scripts/publication-title-baseline.json'):
+  assert Path(p).read_bytes()==blob(rev,p)
+ old=json.loads(blob(rev,ledger)); new=json.loads(Path(ledger).read_bytes()); assert len(old['items'])==169 and len(new['items'])==178 and new['items'][:169]==old['items']
+ assert {r['url']:r for r in new['items'][169:]}=={v['row']['url']:v['row'] for v in articles.values()}
+ assert set(old)==set(new); metadata_changes={'date','updated_at','last_content_modified_at','targets','indexed_totals','items'}; assert all(new[k]==old[k] for k in set(old)-metadata_changes)
+ assert new['date']=='2026-12-26' and new['updated_at']==q['updated_at']
+ assert new['last_content_modified_at']==max(x['row']['modified_at'] for x in articles.values()); assert new['targets']==dict(old['targets'],article_topics_published=2,article_pages_published=2)
+ assert new['indexed_totals']=={k:v+9 if k in ('article_topics','article_pages') else v for k,v in old['indexed_totals'].items()}
+ ix0,ix1=json.loads(blob(rev,idx)),json.loads(Path(idx).read_bytes()); assert len(ix0)==94 and len(ix1)==103 and ix1[9:]==ix0 and {x['url'] for x in ix1[:9]}==files
+ ix={e['url']:e for e in ix1[:9]}; home=BeautifulSoup(Path('index.html').read_bytes(),'html.parser'); desks={d:BeautifulSoup(Path(f'section-{d}.html').read_bytes(),'html.parser') for d in sections}; stamp=datetime.fromisoformat(q['updated_at']); counts=Counter()
+ for f,spec in articles.items():
+  assert set(spec)=={'before_sha256','after_sha256','css_only','desk','row','search_blocks_omitted'}
+  a,b=blob(rev,f),Path(f).read_bytes(); assert digest(a)==spec['before_sha256'] and digest(b)==spec['after_sha256']; old_page=BeautifulSoup(a,'html.parser'); page=BeautifulSoup(b,'html.parser'); css_selector='link[href^="editorial-figures.css"]'
+  needs=bool(old_page.select_one('meta[property="og:type"][content="article"]')) and not bool(old_page.select_one(css_selector)); assert spec['css_only']==needs
+  if needs: assert a.count(b'</head>')==1 and b==a.replace(b'</head>',b'<link href="editorial-figures.css" rel="stylesheet"/>\n</head>',1) and len(page.select(css_selector))==1
+  else: assert a==b
+  desk,row=spec['desk'],spec['row']; expected_desk={'issue':'verify','region':'history'}.get(f.split('-')[1],f.split('-')[1]); assert desk==expected_desk
+  assert set(row)=={'id','date','url','section','language','channel','edition','status','modified_at','publication_time_basis','publicly_observed_by','verified_at','evidence_url'}
+  date=f[-13:-9]+'-'+f[-9:-7]+'-'+f[-7:-5]; assert row['date']==date and row['id']==f.removesuffix('.html')
+  assert row['section']==sections[desk] and (row['language'],row['channel'],row['edition'],row['status'])==('ko','web','local' if desk=='songpa' else 'daily','published')
+  assert row['url']==row['evidence_url']==repo+f==page.select_one('link[rel=canonical]')['href']
+  assert row['publication_time_basis']=='observed_publicly_by_not_first_release'; assert row['verified_at']==row['publicly_observed_by']; observed=datetime.fromisoformat(row['publicly_observed_by']); mtime=subprocess.check_output(['git','log','-1','--format=%cI',rev,'--',f],text=True).strip(); assert row['modified_at']==mtime and datetime.fromisoformat(mtime)<=observed<=stamp
+  title=page.h1.get_text(' ',strip=True); deck=page.select_one('meta[name=description]')['content'].strip()
+  for collection in (home,desks[desk]):
+   cards=collection.select(f'#section-{desk} > article.innovation-current-card:has(h3 a[href="{f}"])'); assert len(cards)==1 and cards[0].select_one('h3 a').get_text(' ',strip=True)==title
+   assert cards[0].select_one('p.timeline-note').get_text(' ',strip=True)==date.replace('-','.')+' · '+sections[desk] and cards[0].select_one('h3 + p').get_text(' ',strip=True)==deck
+  body=page.main or page.body; trimmed=0
+  for node in body.select('script,style,nav'):node.decompose()
+  for node in list(body.select('figcaption,p,li,td,th,blockquote,h2,h3')):
+   if node.name and node.parent and '\uc758\uc7a5' in node.get_text(' ',strip=True):node.decompose();trimmed+=1
+  assert ix[f]==dict(title=title,lang='ko',url=f,text=body.get_text(' ',strip=True)) and trimmed==spec['search_blocks_omitted']
+  counts[date]+=1
+ assert counts=={'2026-12-25':7,'2026-12-26':2}
+ assert home.select_one('#innovation-lead')['data-lead-key']=='innovation-assembly-filibuster-sunset-20261226.html' and home.select_one('.today-edition-summary strong').get_text(' ',strip=True)=='12/26 상설 2편'
+ # The checked executor uses this only for the Innovation reconciliation. Apply the normal title
+ # gate's token, extension set, 24-character context, hash and per-path multiplicity.
+ # The only extra allowance is an identical context already present on the fetched
+ # origin/main, in the same path and with no increase in its occurrence count.
+ from collections import Counter
+ assert subprocess.check_output(['git','rev-parse','refs/remotes/origin/main'], text=True).strip() == rev, 'refresh origin/main and rebuild Innovation scope against its exact tip'
+ token = '\uc758\uc7a5'
+ extensions = {'.html','.js','.json','.md','.txt','.xml','.svg','.csv'}
+ reviewed = json.loads(blob(rev,'scripts/publication-title-baseline.json'))
+ names = subprocess.check_output(['git','ls-files','-z']).decode('utf-8').rstrip('\0').split('\0')
+ baseline_names = set(subprocess.check_output(['git','ls-tree','-rz','--name-only',rev]).decode('utf-8').rstrip('\0').split('\0'))
+
+ def title_contexts(text):
+     return Counter(text[max(0,hit.start()-24):hit.end()+24] for hit in re.finditer(token,text))
+
+ bad, total, live_only = [], 0, 0
+ for name in names:
+     path = Path(name)
+     if path.suffix not in extensions or name.startswith('scripts/') or not path.is_file():
+         continue
+     try:
+         current_text = path.read_bytes().decode('utf-8')
+     except UnicodeError:
+         continue
+     contexts = title_contexts(current_text)
+     if not contexts:
+         continue
+     total += sum(contexts.values())
+     live = title_contexts(blob(rev,name).decode('utf-8')) if name in baseline_names else Counter()
+     allowed_hashes = Counter(reviewed.get(name, []))
+     for context, amount in contexts.items():
+         key = digest(context.encode('utf-8'))
+         live_only += max(0, min(amount, live[context])-allowed_hashes[key])
+     extra = contexts - live
+     # Count any existing exact-context occurrences against the reviewed slots first.
+     allowed_hashes -= Counter({digest(context.encode('utf-8')):amount for context,amount in (contexts & live).items()})
+     for context, amount in extra.items():
+         key = digest(context.encode('utf-8'))
+         if amount > allowed_hashes[key]:
+             bad.append(name)
+         allowed_hashes[key] = max(0,allowed_hashes[key]-amount)
+ assert not bad, 'STOP Innovation compare title gate: unreviewed changed or new title-token context in '+', '.join(sorted(set(bad)))
+ print(f'PASS Innovation compare title gate: {total} title-token contexts, including {live_only} byte-identical origin/main contexts outside the recorded baseline; no new unreviewed contexts')
+ print('PASS Innovation ledger 169 to 178: Dec 25 seven, Dec 26 two; 9 observed-by proofs, 8 CSS-only article changes, 7 section pages, 103 search entries')
+ sys.exit(0)
 if 'songpa_notice_revision' in scope:
  from hashlib import sha256
  assert set(scope)=={'base','songpa_notice_revision'}; q=scope['songpa_notice_revision']; stamp=q['edited_at']; assert datetime.fromisoformat(stamp).tzinfo is not None

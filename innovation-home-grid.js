@@ -45,13 +45,19 @@
     }
     return {date, cards};
   }
+  function publicTime(item) {
+    // A byte-matched public read proves availability by this time, not first publication.
+    const value = typeof item.published_at === 'string' ? item.published_at
+      : item.publication_time_basis === 'observed_publicly_by_not_first_release' && item.evidence_url === item.url
+        ? item.publicly_observed_by : null;
+    return typeof value === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(value) ? Date.parse(value) : NaN;
+  }
   function pick(items, now) {
     const {date, cards} = snapshot(now), selected = new Map(), seen = new Set();
     for (const item of items) {
       if (!item || item.status !== 'published' || item.channel !== 'web' || item.language !== 'ko' || item.date !== date) continue;
-      if (typeof item.published_at !== 'string' || !/T.*(?:Z|[+-]\d\d:\d\d)$/.test(item.published_at)) continue;
-      const when = Date.parse(item.published_at);
-      if (!Number.isFinite(when) || when > now || dayKey(when) !== date) continue;
+      const when = publicTime(item);
+      if (!Number.isFinite(when) || when > now || (typeof item.published_at === 'string' && dayKey(when) !== date)) continue;
       const id = deskByLabel.get(item.section), key = articleKey(item.url);
       const card = key && id && cards.get(key)?.get(id);
       if (!card || seen.has(key)) continue;
@@ -82,8 +88,8 @@
       // Verified extras compete for latest lead, but never for regular desk picks.
       if (item.status !== 'published' && !(item.status === 'published_verified' && item.edition === 'extra' && item.published_at === item.verified_at && item.evidence_url === item.url)) continue;
       const key = articleKey(item.url);
-      if (!key || typeof item.published_at !== 'string' || !/T.*(?:Z|[+-]\d\d:\d\d)$/.test(item.published_at)) continue;
-      const when = Date.parse(item.published_at);
+      if (!key) continue;
+      const when = publicTime(item);
       if (!Number.isFinite(when) || when > now || !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || item.date > dayKey(now)) continue;
       rows.push({key, when, date:item.date, section:item.section});
     }
