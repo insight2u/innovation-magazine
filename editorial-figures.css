@@ -16,3 +16,11 @@ main table[data-diagram-type=table]{max-width:100%;font-size:13px;line-height:1.
 body:not(:has(#innovation-nav)) main figure.refined-procedure{margin:26px auto 34px}
 body:not(:has(#innovation-nav)) main figure[data-media-type=illustration]{margin:26px auto}
 @media(max-width:600px){body:not(:has(#innovation-nav)) main figure.refined-procedure,body:not(:has(#innovation-nav)) main figure[data-media-type=illustration]{margin:22px auto}}
+
+/* Image audit 2026-12-26: prevent overlap/crop/overflow on all article images. */
+img{max-width:100%;height:auto}
+figure{max-width:100%}
+figure img{display:block}
+figcaption{overflow-wrap:anywhere}
+svg{max-width:100%;height:auto}
+main table{max-width:100%}
