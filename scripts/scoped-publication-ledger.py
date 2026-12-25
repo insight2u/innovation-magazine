@@ -14,6 +14,39 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'innovation_reviewed_titles_hwang_metadata' in scope:
+ from collections import Counter
+ from hashlib import sha256
+ from html import escape
+ import re
+ mode='innovation_reviewed_titles_hwang_metadata'; q=scope[mode]
+ assert set(scope)=={'base',mode} and set(q)=={'additions','article','metadata','sha256'}
+ assert rev=='1eeb056e2883444329cb394cbf805a8551e221cc'
+ assert subprocess.check_output(['git','rev-parse','refs/remotes/origin/main'],text=True).strip()==rev
+ script='scripts/scoped-publication-ledger.py'; baseline='scripts/publication-title-baseline.json'; page='innovation-people-hwang-unha-administrative-capital-record-20261225.html'; assert q['article']==page
+ changed=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines()); assert changed=={script,baseline,page}==set(q['sha256'])
+ for f,h in q['sha256'].items(): assert sha256(Path(f).read_bytes()).hexdigest()==h
+ old=lambda f:subprocess.check_output(['git','show',rev+':'+f]); prior=json.loads(old(baseline)); additions=q['additions']; assert set(additions)=={
+  'innovation-assembly-filibuster-sunset-20261226.html','innovation-issue-negotiating-group-20-seats-20261225.html',
+  'innovation-today-choheedae-impeachment-filed-20261210.html','innovation-today-impeachment-report9-vote10-20261209.html'}
+ fixed_counts=[6,2,2,2]; assert list(map(len,additions.values()))==fixed_counts
+ for f,hashes in additions.items():
+  assert Path(f).read_bytes()==old(f) and f not in prior
+  s=Path(f).read_text(); expected=[sha256(s[max(0,m.start()-24):m.end()+24].encode()).hexdigest() for m in re.finditer('\uc758\uc7a5',s)]
+  assert hashes==expected and len(set(hashes))==len(hashes)
+ suffix=json.dumps(additions,ensure_ascii=True,indent=1).encode(); assert old(baseline).endswith(b'\n}\n')
+ assert Path(baseline).read_bytes()==old(baseline)[:-3]+b','+suffix[1:]+b'\n'
+ b=old(page); soup=BeautifulSoup(b,'html.parser'); image=soup.select_one('figure img[src]'); m=q['metadata']; actual={
+  'og:type':'article','og:site_name':'Innovation Magazine','og:locale':'ko_KR','og:title':soup.h1.get_text(' ',strip=True),
+  'og:description':soup.select_one('meta[name="description"]')['content'],'og:url':soup.select_one('link[rel="canonical"]')['href'],
+  'article:section':'사람과 기록','og:image':image['src'],'og:image:width':'960','og:image:height':'447','og:image:type':'image/jpeg',
+  'og:image:alt':'세종 정부청사 전경(2014년 자료사진). Minseong Kim · Wikimedia Commons · CC BY-SA 4.0.'}
+ assert m==actual and b.count(b'</head>')==1
+ add=''.join(f'<meta content="{escape(v,quote=True)}" property="{k}"/>\n' for k,v in m.items())+'<link href="editorial-figures.css" rel="stylesheet"/>\n'; assert Path(page).read_bytes()==b.replace(b'</head>',add.encode()+b'</head>',1)
+ subprocess.run([sys.executable,'scripts/publication-title-gate.py'],check=True)
+ print('PASS: twelve semantically reviewed title-context digests across four unchanged articles; one head-only Innovation metadata/CSS correction; prior baseline and publication ledger preserved')
+ sys.exit(0)
+
 if 'innovation_live_reconcile_dec25_26' in scope:
  from hashlib import sha256
  from pathlib import Path
