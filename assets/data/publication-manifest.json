@@ -2611,6 +2611,21 @@
       "publicly_observed_by": "2026-12-29T13:10:00+09:00",
       "verified_at": "2026-12-29T13:10:00+09:00",
       "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-issue-gmo-label-verify-20261229.html"
+    },
+    {
+      "id": "innovation-songpa-bangi-budget-20261229",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-bangi-budget-20261229.html",
+      "section": "송파구",
+      "language": "ko",
+      "channel": "web",
+      "edition": "daily",
+      "status": "published",
+      "modified_at": "2026-12-29T19:00:29+09:00",
+      "publication_time_basis": "observed_publicly_by_not_first_release",
+      "publicly_observed_by": "2026-12-29T19:07:00+09:00",
+      "verified_at": "2026-12-29T19:07:00+09:00",
+      "evidence_url": "https://insight2u.github.io/innovation-magazine/innovation-songpa-bangi-budget-20261229.html"
     }
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
