@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T13:10:00+09:00",
+  "updated_at": "2026-12-29T19:30:00+09:00",
   "targets": {
     "article_topics_daily_minimum": 6,
     "article_topics_published": 9,
@@ -2630,15 +2630,12 @@
   ],
   "note": "11/29 신규6편·6개섹션과 새 만평. 관련영상은 직접 관련3편만 제한된 검증범위를 밝혀 연결. 나머지3편 영상 미확보, FB·별도팟캐스트 미완료. 전매체 완성본 아님.",
   "cartoon": {
-    "date": "2026-12-19",
-    "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261219.html",
-    "video_url": "https://insight2u.github.io/innovation-magazine/assets/graphics/innovation-cartoon-20261219-v2.mp4",
-    "poster_url": "https://insight2u.github.io/innovation-magazine/assets/graphics/innovation-cartoon-20261219-poster.jpg",
+    "date": "2026-12-29",
+    "url": "https://insight2u.github.io/innovation-magazine/innovation-cartoon-20261229.html",
+    "video_url": "https://insight2u.github.io/innovation-magazine/assets/graphics/innovation-cartoon-20261229.mp4",
+    "poster_url": "https://insight2u.github.io/innovation-magazine/assets/graphics/innovation-cartoon-20261229-poster.jpg",
     "image_host": "GitHub Pages",
-    "status": "published",
-    "published_at": "2026-12-19T09:34:24+09:00",
-    "version": 2,
-    "modified_at": "2026-12-19T09:34:59+09:00"
+    "status": "published"
   },
   "related_video_articles": 3,
   "last_content_modified_at": "2026-12-29T13:10:00+09:00",
@@ -2734,6 +2731,14 @@
       "listing_pages_covered": 2,
       "new_articles_from_revision": 1,
       "notes": "12/29 쟁점과 검증 GMO 표시제 검증 기사 등재. 같은 커밋에서 홈 카드 5편 복원·배지 9편 복구."
+    },
+    {
+      "modified_at": "2026-12-29T19:30:00+09:00",
+      "kind": "cartoon_2026_12_29",
+      "article_pages_covered": 1,
+      "listing_pages_covered": 1,
+      "new_articles_from_revision": 0,
+      "notes": "12/29 만평 \"마지막 한 알\" 제작·게시(일몰법 5건 자정 효력 만료 소재). 홈 최신 만평 교체, 12/22는 지난 만평으로 이동."
     }
   ]
 }
